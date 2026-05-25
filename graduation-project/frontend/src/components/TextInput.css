@@ -1,0 +1,73 @@
+.text-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+}
+
+.text-input-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  height: 100%;
+}
+
+.input-with-button {
+  display: flex;
+  gap: 8px;
+}
+
+.text-input-field {
+  flex-grow: 1;
+  padding: 10px 12px;
+  border: 1px solid #91d5ff;
+  border-radius: 4px;
+  resize: vertical;
+  font-family: inherit;
+  font-size: 0.9em;
+  box-sizing: border-box;
+  background-color: white;
+  transition: border-color 0.3s;
+  min-width: 0; /* Allows flex item to shrink below its content size */
+}
+
+.text-input-field:focus {
+  outline: none;
+  border-color: #1890ff;
+  box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+.submit-btn {
+  background: #1890ff;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9em;
+  font-weight: 500;
+  transition: all 0.3s;
+  min-width: 60px;
+  height: 40px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background: #096dd9;
+}
+
+.submit-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.error-message {
+  padding: 6px 8px;
+  background-color: #f8d7da;
+  border-radius: 4px;
+  color: #721c24;
+  font-size: 0.8em;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

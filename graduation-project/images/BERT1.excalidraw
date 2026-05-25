@@ -1,0 +1,3241 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "https://excalidraw.com",
+  "elements": [
+    {
+      "id": "lSWCx86w7CpGAZ1fNYsLS",
+      "type": "rectangle",
+      "x": 94.99611666766695,
+      "y": -4611.854005509177,
+      "width": 563.8095310756142,
+      "height": 718.6666870117197,
+      "angle": 1.5707963267948957,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#a5d8ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b21",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1640579624,
+      "version": 645,
+      "versionNonce": 1284907288,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623584285,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "5d5HnBuRYUucE3WrDvF8R",
+      "type": "rectangle",
+      "x": 41.86120637513238,
+      "y": -4486.643726769969,
+      "width": 664,
+      "height": 459.9999389648438,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b23",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 97048,
+      "version": 1260,
+      "versionNonce": 1336088,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "5qzrUeIXG4ngJ5GJGOBdO",
+      "type": "rectangle",
+      "x": -510.54219372156035,
+      "y": -4418.782522442072,
+      "width": 82.66671752929683,
+      "height": 366.6666259765629,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffec99",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b26",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2065460072,
+      "version": 828,
+      "versionNonce": 1657396248,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "cwRZ62HcirGC4GPhVFJnK",
+          "type": "arrow"
+        },
+        {
+          "id": "tooOfjSUzG--heLGDpJiz",
+          "type": "arrow"
+        },
+        {
+          "id": "4NpKBsrIn8Myt2Qdi6WRh",
+          "type": "arrow"
+        },
+        {
+          "id": "ptRAgnwWg593PpSzoW-Wf",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763621023655,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "nH8q6QHhLgNVl54oJ8G2N",
+      "type": "rectangle",
+      "x": -127.71825405987663,
+      "y": -4449.949178936206,
+      "width": 93.33331298828126,
+      "height": 429.3333740234375,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b29",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 533802328,
+      "version": 559,
+      "versionNonce": 1895096936,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "fKjI94mK7M6NQL8_IIOVJ"
+        },
+        {
+          "id": "NP7ThFAVGN_uuUg5qxLa9",
+          "type": "arrow"
+        },
+        {
+          "id": "dNL7qxGgOdmlBR-7IFoLZ",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763623634309,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "fKjI94mK7M6NQL8_IIOVJ",
+      "type": "text",
+      "x": -122.17956540020865,
+      "y": -4255.282491924488,
+      "width": 82.25593566894531,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b2A",
+      "roundness": null,
+      "seed": 1100054824,
+      "version": 495,
+      "versionNonce": 1863243800,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623634309,
+      "link": null,
+      "locked": false,
+      "text": "Input\nEmbedding",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "nH8q6QHhLgNVl54oJ8G2N",
+      "originalText": "Input\nEmbedding",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "y_VcqApa7cyRQEtJKs74z",
+      "type": "rectangle",
+      "x": 782.9484939869984,
+      "y": -4449.949178936206,
+      "width": 56.66668701171878,
+      "height": 429.3333740234375,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b2A04",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 557518696,
+      "version": 989,
+      "versionNonce": 1242405224,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "wGuiLF9hDdhyCjCpr39Q6"
+        }
+      ],
+      "updated": 1763623707164,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "wGuiLF9hDdhyCjCpr39Q6",
+      "type": "text",
+      "x": 788.9698562916859,
+      "y": -4245.282491924488,
+      "width": 44.62396240234375,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b2A08",
+      "roundness": null,
+      "seed": 1867381528,
+      "version": 936,
+      "versionNonce": 1514213656,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623707164,
+      "link": null,
+      "locked": false,
+      "text": "Linear",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "y_VcqApa7cyRQEtJKs74z",
+      "originalText": "Linear",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "3IL7hvIvXNy_fdsL8x20p",
+      "type": "rectangle",
+      "x": 893.6152420338734,
+      "y": -4449.949178936206,
+      "width": 71.99993896484378,
+      "height": 429.3333740234375,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b2A0A",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1692313192,
+      "version": 1073,
+      "versionNonce": 1262408472,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "2NuzEkZi9q0iqM6P-_Ttw"
+        }
+      ],
+      "updated": 1763623732464,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "2NuzEkZi9q0iqM6P-_Ttw",
+      "type": "text",
+      "x": 899.455238371764,
+      "y": -4245.282491924488,
+      "width": 60.3199462890625,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b2A0C",
+      "roundness": null,
+      "seed": 1519604760,
+      "version": 1034,
+      "versionNonce": 1193586712,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623732464,
+      "link": null,
+      "locked": false,
+      "text": "Softmax",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "3IL7hvIvXNy_fdsL8x20p",
+      "originalText": "Softmax",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "type": "line",
+      "version": 2203,
+      "versionNonce": 1570418536,
+      "isDeleted": false,
+      "id": "j4jUFLkvn-Ts1UPqw5I-o",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 746.29913662464,
+      "y": -4250.298428160899,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 1041674792,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623591805,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5DV",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "type": "line",
+      "version": 2342,
+      "versionNonce": 568761880,
+      "isDeleted": false,
+      "id": "Q0HIWMANCce0tAXAKEggm",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 852.9215255548737,
+      "y": -4432.262549569123,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 1201900632,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623680757,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5Dl",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "type": "line",
+      "version": 2570,
+      "versionNonce": 1220537192,
+      "isDeleted": false,
+      "id": "7D23ODKAqg3txtIJjQiZy",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 978.2547775079987,
+      "y": -4432.262549569123,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 1869005848,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623737288,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5Dn",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "type": "line",
+      "version": 2364,
+      "versionNonce": 1273753448,
+      "isDeleted": false,
+      "id": "D78KdOzq2uRv05FypxlLB",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 853.0079263472925,
+      "y": -4306.2599371691085,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 448014120,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623680757,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5Dt",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "type": "line",
+      "version": 2592,
+      "versionNonce": 192822888,
+      "isDeleted": false,
+      "id": "zfmNefvc8gsxsbBaIicpJ",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 978.3411783004175,
+      "y": -4306.2599371691085,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 845752680,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623737288,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5Du",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "type": "line",
+      "version": 2396,
+      "versionNonce": 748362520,
+      "isDeleted": false,
+      "id": "bXiDZ0UQnga75G8jj1yxX",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 852.935001418597,
+      "y": -4176.667612479429,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 419243608,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623680757,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5Dx",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "type": "line",
+      "version": 2624,
+      "versionNonce": 687485288,
+      "isDeleted": false,
+      "id": "BqH8NgmSpQXzV46wQTBFo",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 978.268253371722,
+      "y": -4176.667612479429,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 1663467800,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623737288,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5DxV",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "type": "line",
+      "version": 2414,
+      "versionNonce": 1384759912,
+      "isDeleted": false,
+      "id": "0x6_9BVsqZ_t3u6_pTsLJ",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 852.8624845537652,
+      "y": -4059.382933147323,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 163232808,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623680757,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5Dz",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "type": "line",
+      "version": 2642,
+      "versionNonce": 947897448,
+      "isDeleted": false,
+      "id": "pRJ5tGjBkKv-JFUwiNXSN",
+      "fillStyle": "hachure",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "angle": 0,
+      "x": 978.1957365068902,
+      "y": -4059.382933147323,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "width": 28.79811650804362,
+      "height": 33.333251953124986,
+      "seed": 693091432,
+      "groupIds": [],
+      "boundElements": [],
+      "updated": 1763623737288,
+      "link": null,
+      "locked": false,
+      "startBinding": null,
+      "endBinding": null,
+      "lastCommittedPoint": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          3.552713678800501e-15,
+          16.666625976562493
+        ],
+        [
+          17.278869904826177,
+          16.666625976562504
+        ],
+        [
+          17.27886990482617,
+          24.999938964843743
+        ],
+        [
+          28.79811650804362,
+          8.333312988281254
+        ],
+        [
+          17.278869904826166,
+          -8.333312988281246
+        ],
+        [
+          17.278869904826166,
+          -7.105427357601002e-15
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "index": "b5Dz8",
+      "frameId": null,
+      "roundness": null,
+      "polygon": true
+    },
+    {
+      "id": "BHzyXPo0UTmZP0quQX3m9",
+      "type": "text",
+      "x": 782.3232431258265,
+      "y": -4477.504097456974,
+      "width": 56.735931396484375,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d0bfff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5I",
+      "roundness": null,
+      "seed": 790938712,
+      "version": 983,
+      "versionNonce": 1856616984,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623745686,
+      "link": null,
+      "locked": false,
+      "text": "(768, 4)",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "(768, 4)",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "MOyi0Xgm4IzffHLSgCI5v",
+      "type": "text",
+      "x": 1016.5282103311656,
+      "y": -4433.764713466036,
+      "width": 48,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd43b",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5K",
+      "roundness": null,
+      "seed": 131581272,
+      "version": 657,
+      "versionNonce": 1306606872,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623782918,
+      "link": null,
+      "locked": false,
+      "text": "上一段",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "上一段",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "v-wT7JbaStLOjBkyeABpq",
+      "type": "text",
+      "x": 1016.5282103311656,
+      "y": -4307.764713466036,
+      "width": 48,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd43b",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5KV",
+      "roundness": null,
+      "seed": 861449576,
+      "version": 717,
+      "versionNonce": 929772392,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623790213,
+      "link": null,
+      "locked": false,
+      "text": "下一段",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "下一段",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "kvvrjsFa6lclvO4dwRxcN",
+      "type": "text",
+      "x": 1016.5282103311656,
+      "y": -4177.764713466036,
+      "width": 64,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd43b",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5Kl",
+      "roundness": null,
+      "seed": 941431320,
+      "version": 776,
+      "versionNonce": 1460401000,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623798430,
+      "link": null,
+      "locked": false,
+      "text": "重复播放",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "重复播放",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "9B2NSReoouOz07KeYEmp4",
+      "type": "text",
+      "x": 1016.5282103311656,
+      "y": -4060.431339442598,
+      "width": 64,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd43b",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5Kt",
+      "roundness": null,
+      "seed": 1481660952,
+      "version": 875,
+      "versionNonce": 513536616,
+      "isDeleted": false,
+      "boundElements": [],
+      "updated": 1763623802285,
+      "link": null,
+      "locked": false,
+      "text": "片段查询",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "片段查询",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cWI4lT3JYLVS5pxgPzBxP",
+      "type": "rectangle",
+      "x": -818.2089265096463,
+      "y": -4309.449178936213,
+      "width": 35.33331298828125,
+      "height": 147.33334350585938,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5S",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 279645208,
+      "version": 883,
+      "versionNonce": 1000688920,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "Y1Q3ER-tWNdHL_qXwd6Zn"
+        },
+        {
+          "id": "aIwlLi08rhrvfEgWrd7f8",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "Y1Q3ER-tWNdHL_qXwd6Zn",
+      "type": "text",
+      "x": -808.5422700155057,
+      "y": -4285.782507183283,
+      "width": 16,
+      "height": 100,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5T",
+      "roundness": null,
+      "seed": 1641668632,
+      "version": 837,
+      "versionNonce": 413919768,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false,
+      "text": "只\n因\n你\n太\n美",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "cWI4lT3JYLVS5pxgPzBxP",
+      "originalText": "只因你太美",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "kYqeij9WGOEgiA_f5n4VJ",
+      "type": "rectangle",
+      "x": -711.5422242391385,
+      "y": -4285.782522442072,
+      "width": 98.66665649414062,
+      "height": 98.66665649414062,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5W",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 776966504,
+      "version": 858,
+      "versionNonce": 1822049304,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "rUlXKbrMoGfCx1ivUoGKE"
+        },
+        {
+          "id": "aIwlLi08rhrvfEgWrd7f8",
+          "type": "arrow"
+        },
+        {
+          "id": "cwRZ62HcirGC4GPhVFJnK",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "rUlXKbrMoGfCx1ivUoGKE",
+      "type": "text",
+      "x": -696.4808610189236,
+      "y": -4246.449194195002,
+      "width": 68.54393005371094,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5X",
+      "roundness": null,
+      "seed": 671676520,
+      "version": 814,
+      "versionNonce": 1844052248,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false,
+      "text": "Tokenizer",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "kYqeij9WGOEgiA_f5n4VJ",
+      "originalText": "Tokenizer",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "wsGWHnw4I0lNpYBPLdeJ5",
+      "type": "rectangle",
+      "x": -288.87556774499785,
+      "y": -4413.11589646551,
+      "width": 98.66665649414062,
+      "height": 98.66665649414062,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5XG",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 677920280,
+      "version": 1041,
+      "versionNonce": 1294694424,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "IOW6Jag11Bbexuh7opmvS"
+        },
+        {
+          "id": "4NpKBsrIn8Myt2Qdi6WRh",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "IOW6Jag11Bbexuh7opmvS",
+      "type": "text",
+      "x": -280.6702073324002,
+      "y": -4383.782568218439,
+      "width": 82.25593566894531,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5XV",
+      "roundness": null,
+      "seed": 534007656,
+      "version": 1017,
+      "versionNonce": 238335256,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false,
+      "text": "Token\nEmbedding",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "wsGWHnw4I0lNpYBPLdeJ5",
+      "originalText": "Token\nEmbedding",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "yu1q7HLyKGmNcteuDLK83",
+      "type": "rectangle",
+      "x": -288.87556774499785,
+      "y": -4285.449178936213,
+      "width": 98.66665649414062,
+      "height": 98.66665649414062,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5Xd",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1690333800,
+      "version": 1092,
+      "versionNonce": 1756122904,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "XxmKPj9SId-tj0YuEn81u"
+        },
+        {
+          "id": "tooOfjSUzG--heLGDpJiz",
+          "type": "arrow"
+        },
+        {
+          "id": "NP7ThFAVGN_uuUg5qxLa9",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "XxmKPj9SId-tj0YuEn81u",
+      "type": "text",
+      "x": -280.6702073324002,
+      "y": -4256.1158506891425,
+      "width": 82.25593566894531,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5Xl",
+      "roundness": null,
+      "seed": 461654040,
+      "version": 1072,
+      "versionNonce": 1367518232,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false,
+      "text": "Segment\nEmbedding",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "yu1q7HLyKGmNcteuDLK83",
+      "originalText": "Segment\nEmbedding",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "bQjYg4TAgN-lp0uFlAyWA",
+      "type": "rectangle",
+      "x": -288.87556774499785,
+      "y": -4160.782491924494,
+      "width": 98.66665649414062,
+      "height": 98.66665649414062,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#b2f2bb",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5Xp",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 575479400,
+      "version": 1148,
+      "versionNonce": 106955544,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "lpNJTJUUYd0d9Khw-M_7i"
+        },
+        {
+          "id": "ptRAgnwWg593PpSzoW-Wf",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "lpNJTJUUYd0d9Khw-M_7i",
+      "type": "text",
+      "x": -280.6702073324002,
+      "y": -4131.449163677424,
+      "width": 82.25593566894531,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5Xt",
+      "roundness": null,
+      "seed": 1265130520,
+      "version": 1143,
+      "versionNonce": 1721753624,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023656,
+      "link": null,
+      "locked": false,
+      "text": "Positional\nEmbedding",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "bQjYg4TAgN-lp0uFlAyWA",
+      "originalText": "Positional\nEmbedding",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "aIwlLi08rhrvfEgWrd7f8",
+      "type": "arrow",
+      "x": -777.875613521365,
+      "y": -4235.882507183284,
+      "width": 61.33338928222656,
+      "height": 0.6666870117178405,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5Y",
+      "roundness": null,
+      "seed": 497401624,
+      "version": 1946,
+      "versionNonce": 2055780888,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          61.33338928222656,
+          -0.6666870117178405
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "cWI4lT3JYLVS5pxgPzBxP",
+        "focus": -0.0013574659696404482,
+        "gap": 5,
+        "fixedPoint": [
+          1.1415095154439188,
+          0.4993212670151798
+        ]
+      },
+      "endBinding": {
+        "elementId": "kYqeij9WGOEgiA_f5n4VJ",
+        "focus": 0.002027027236012694,
+        "gap": 5,
+        "fixedPoint": [
+          -0.050675680900334634,
+          0.4989864863819896
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "qHMcJ_gmGFfq3TgqwDQU2",
+      "type": "rectangle",
+      "x": -499.8755067098416,
+      "y": -4306.782522442072,
+      "width": 61.333343505859375,
+      "height": 61.333343505859375,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5a",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2066379288,
+      "version": 770,
+      "versionNonce": 1654241048,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "70LjJVic1pw0fmO-3Wstk"
+        }
+      ],
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "70LjJVic1pw0fmO-3Wstk",
+      "type": "text",
+      "x": -480.9528229940213,
+      "y": -4286.1158506891425,
+      "width": 23.48797607421875,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5b",
+      "roundness": null,
+      "seed": 1060310296,
+      "version": 755,
+      "versionNonce": 2038633496,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "text": "T 1",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "qHMcJ_gmGFfq3TgqwDQU2",
+      "originalText": "T 1",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "Mf35oAe6cX9TzphM9ENVu",
+      "type": "rectangle",
+      "x": -499.8755067098416,
+      "y": -4388.11589646551,
+      "width": 61.333343505859375,
+      "height": 61.333343505859375,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5b4",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 1877420824,
+      "version": 824,
+      "versionNonce": 87609624,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "zsvBJVyRBwr9KNUFw9Q7a"
+        }
+      ],
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "zsvBJVyRBwr9KNUFw9Q7a",
+      "type": "text",
+      "x": -488.9128068197049,
+      "y": -4367.44922471258,
+      "width": 39.40794372558594,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5b8",
+      "roundness": null,
+      "seed": 1170649704,
+      "version": 816,
+      "versionNonce": 1831792152,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "text": "[CLS]",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "Mf35oAe6cX9TzphM9ENVu",
+      "originalText": "[CLS]",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "kZ9gafMMmfkeGbUyOvZy6",
+      "type": "rectangle",
+      "x": -499.8755067098416,
+      "y": -4224.449148418635,
+      "width": 61.333343505859375,
+      "height": 61.333343505859375,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5bG",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 299012120,
+      "version": 827,
+      "versionNonce": 173632280,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "LL0jtpwegN9T40_WwpdAp"
+        }
+      ],
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "LL0jtpwegN9T40_WwpdAp",
+      "type": "text",
+      "x": -474.8008301961697,
+      "y": -4203.782476665705,
+      "width": 11.183990478515625,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5bV",
+      "roundness": null,
+      "seed": 376446312,
+      "version": 817,
+      "versionNonce": 1999390744,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "text": "...",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "kZ9gafMMmfkeGbUyOvZy6",
+      "originalText": "...",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "5MeAJIjMBft4ipig2YZW5",
+      "type": "rectangle",
+      "x": -499.8755067098416,
+      "y": -4142.449148418635,
+      "width": 61.333343505859375,
+      "height": 61.333343505859375,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5bd",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 775772776,
+      "version": 874,
+      "versionNonce": 1604027672,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "P7ECwPQATT1hmqdStdm0X"
+        }
+      ],
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "P7ECwPQATT1hmqdStdm0X",
+      "type": "text",
+      "x": -482.08082134607207,
+      "y": -4121.782476665705,
+      "width": 25.743972778320312,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5bl",
+      "roundness": null,
+      "seed": 1655300120,
+      "version": 878,
+      "versionNonce": 1360732696,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "text": "T N",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "5MeAJIjMBft4ipig2YZW5",
+      "originalText": "T N",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "cwRZ62HcirGC4GPhVFJnK",
+      "type": "arrow",
+      "x": -607.875567744998,
+      "y": -4236.549194195002,
+      "width": 92.33337402343761,
+      "height": 0.999984741211847,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5g",
+      "roundness": null,
+      "seed": 1507989864,
+      "version": 1404,
+      "versionNonce": 178200344,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          92.33337402343761,
+          0.999984741211847
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "kYqeij9WGOEgiA_f5n4VJ",
+        "focus": -0.002027027236018455,
+        "gap": 4.999999999999886,
+        "fixedPoint": [
+          1.0506756809003335,
+          0.4989864863819896
+        ]
+      },
+      "endBinding": {
+        "elementId": "5qzrUeIXG4ngJ5GJGOBdO",
+        "focus": 0.0005454546059821621,
+        "gap": 5,
+        "fixedPoint": [
+          -0.060483833753626606,
+          0.4997272726970083
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "tooOfjSUzG--heLGDpJiz",
+      "type": "arrow",
+      "x": -422.8754761922636,
+      "y": -4235.549209453791,
+      "width": 128.99990844726585,
+      "height": 0.6666412353515625,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5h",
+      "roundness": null,
+      "seed": 282205208,
+      "version": 1210,
+      "versionNonce": 1285258264,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          128.99990844726585,
+          -0.6666412353515625
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "5qzrUeIXG4ngJ5GJGOBdO",
+        "focus": -0.000545454605987016,
+        "gap": 5.66668701171875,
+        "fixedPoint": [
+          1.0604838337536258,
+          0.49972727269700584
+        ]
+      },
+      "endBinding": {
+        "elementId": "yu1q7HLyKGmNcteuDLK83",
+        "focus": 0.002027027236012694,
+        "gap": 4.999999999999886,
+        "fixedPoint": [
+          -0.05067568090033348,
+          0.4989864863819896
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "4NpKBsrIn8Myt2Qdi6WRh",
+      "type": "arrow",
+      "x": -422.8754761922636,
+      "y": -4235.549209453791,
+      "width": 128.99990844726585,
+      "height": 128.33335876464844,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5j",
+      "roundness": null,
+      "seed": 1933011480,
+      "version": 1321,
+      "versionNonce": 688142616,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          64.49995422363293,
+          0
+        ],
+        [
+          64.49995422363293,
+          -128.33335876464844
+        ],
+        [
+          128.99990844726585,
+          -128.33335876464844
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "5qzrUeIXG4ngJ5GJGOBdO",
+        "focus": -0.000545454605987016,
+        "gap": 5.66668701171875,
+        "fixedPoint": [
+          1.0604838337536258,
+          0.49972727269700584
+        ]
+      },
+      "endBinding": {
+        "elementId": "wsGWHnw4I0lNpYBPLdeJ5",
+        "focus": 1.101351361800668,
+        "gap": 4.999999999999886,
+        "fixedPoint": [
+          -0.05067568090033348,
+          0.4989864863819896
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "ptRAgnwWg593PpSzoW-Wf",
+      "type": "arrow",
+      "x": -422.8754761922636,
+      "y": -4235.549209453791,
+      "width": 128.99990844726585,
+      "height": 129.43337402343786,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffc9c9",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5k",
+      "roundness": null,
+      "seed": 1199601432,
+      "version": 1253,
+      "versionNonce": 1397577240,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          64.49995422363293,
+          0
+        ],
+        [
+          64.49995422363293,
+          129.43337402343786
+        ],
+        [
+          128.99990844726585,
+          129.43337402343786
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "5qzrUeIXG4ngJ5GJGOBdO",
+        "focus": -0.000545454605987016,
+        "gap": 5.66668701171875,
+        "fixedPoint": [
+          1.0604838337536258,
+          0.49972727269700584
+        ]
+      },
+      "endBinding": {
+        "elementId": "bQjYg4TAgN-lp0uFlAyWA",
+        "focus": -1.101351361800668,
+        "gap": 4.999999999999886,
+        "fixedPoint": [
+          -0.05067568090033348,
+          0.5540540080770553
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "b8aRx7VW92ejad7Bz-MyZ",
+      "type": "text",
+      "x": -244.34223492029082,
+      "y": -4309.782522442072,
+      "width": 9.599990844726562,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5l",
+      "roundness": null,
+      "seed": 1129102440,
+      "version": 370,
+      "versionNonce": 1886049048,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "text": "+",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "+",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "MsghhNcH2NqfejLVP37c4",
+      "type": "text",
+      "x": -244.34223492029082,
+      "y": -4184.449209453791,
+      "width": 9.599990844726562,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5m",
+      "roundness": null,
+      "seed": 1186506008,
+      "version": 409,
+      "versionNonce": 1724952600,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "text": "+",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "+",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "O-GOWLQFQZwfH4YrEaVrz",
+      "type": "text",
+      "x": -599.7583963731936,
+      "y": -4262.881774778481,
+      "width": 50.799957275390625,
+      "height": 20,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5p",
+      "roundness": null,
+      "seed": 1679379560,
+      "version": 248,
+      "versionNonce": 779283736,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763621023657,
+      "link": null,
+      "locked": false,
+      "text": "Tokens",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "Tokens",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "nnkd9eKyziuyI-R_5wtuq",
+      "type": "rectangle",
+      "x": 263.1944583282574,
+      "y": -4427.977085534618,
+      "width": 98.6666259765625,
+      "height": 387.3333282470703,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#fff9db",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5rG",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 460183400,
+      "version": 1786,
+      "versionNonce": 1791508504,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "UBGMuhFrh-gAS6bsqm1CD"
+        },
+        {
+          "id": "qYp9NZApzebkTwUsvSM2U",
+          "type": "arrow"
+        },
+        {
+          "id": "SvYwxQkanVa1UztbccK9C",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "UBGMuhFrh-gAS6bsqm1CD",
+      "type": "text",
+      "x": 292.3117907867535,
+      "y": -4264.310421411083,
+      "width": 40.43196105957031,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5rV",
+      "roundness": null,
+      "seed": 2089530136,
+      "version": 1587,
+      "versionNonce": 1828224280,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false,
+      "text": "Add\n&\nNorm",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "nnkd9eKyziuyI-R_5wtuq",
+      "originalText": "Add\n&\nNorm",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "xfCRpMJkhJRB0VjTfVaXZ",
+      "type": "rectangle",
+      "x": 585.5277713165386,
+      "y": -4427.977085534618,
+      "width": 98.6666259765625,
+      "height": 387.3333282470703,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#fff9db",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5rX",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 631952488,
+      "version": 1896,
+      "versionNonce": 1987802136,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "8CzTIvU4kNmJLR0yWFAi3"
+        },
+        {
+          "id": "r8fBIQFIhmvEJeSmIiy6F",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "8CzTIvU4kNmJLR0yWFAi3",
+      "type": "text",
+      "x": 614.6451037750347,
+      "y": -4264.310421411083,
+      "width": 40.43196105957031,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5rZ",
+      "roundness": null,
+      "seed": 2120812056,
+      "version": 1701,
+      "versionNonce": 69546264,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false,
+      "text": "Add\n&\nNorm",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "xfCRpMJkhJRB0VjTfVaXZ",
+      "originalText": "Add\n&\nNorm",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "tiohoxBMlZbcuk5XTBzWs",
+      "type": "rectangle",
+      "x": 455.1944583282574,
+      "y": -4427.977085534618,
+      "width": 98.6666259765625,
+      "height": 387.3333282470703,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#e7f5ff",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5rd",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 2115619944,
+      "version": 1873,
+      "versionNonce": 1101908760,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "4rvKGbcUFdA2nxXM4H819"
+        },
+        {
+          "id": "wuiWFZjLlxiS3yAZ7V4Zh",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "4rvKGbcUFdA2nxXM4H819",
+      "type": "text",
+      "x": 474.13578828431207,
+      "y": -4254.310421411083,
+      "width": 60.783966064453125,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5rl",
+      "roundness": null,
+      "seed": 1652919832,
+      "version": 1684,
+      "versionNonce": 83142680,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false,
+      "text": "Feed\nForward",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "tiohoxBMlZbcuk5XTBzWs",
+      "originalText": "Feed\nForward",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "NP7ThFAVGN_uuUg5qxLa9",
+      "type": "arrow",
+      "x": -185.20891125085723,
+      "y": -4236.215850689143,
+      "width": 52.490657190980585,
+      "height": 0.8294877972930408,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5s",
+      "roundness": null,
+      "seed": 814952984,
+      "version": 103,
+      "versionNonce": 2107224600,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623634309,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          52.490657190980585,
+          0.8294877972930408
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "yu1q7HLyKGmNcteuDLK83",
+        "focus": -0.0020270272360005956,
+        "gap": 5,
+        "fixedPoint": [
+          1.0506756809003346,
+          0.4989864863819896
+        ]
+      },
+      "endBinding": {
+        "elementId": "nH8q6QHhLgNVl54oJ8G2N",
+        "focus": 0.0004838709201096251,
+        "gap": 5.000000000000014,
+        "fixedPoint": [
+          -0.05357144024907595,
+          0.4997580645399431
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "9fFoo9GrMdNn6PQS_5QBh",
+      "type": "line",
+      "x": 234.52783235169488,
+      "y": -4234.310421411083,
+      "width": 27.3333740234375,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5t",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 2061495576,
+      "version": 1247,
+      "versionNonce": 273383960,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          27.3333740234375,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "uz9yWs35z3p39AZa1Q_U_",
+      "type": "line",
+      "x": 555.8612063751324,
+      "y": -4234.310421411083,
+      "width": 27.3333740234375,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5tV",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 291167768,
+      "version": 1383,
+      "versionNonce": 1153662744,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          27.3333740234375,
+          0
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": null,
+      "endBinding": null,
+      "startArrowhead": null,
+      "endArrowhead": null,
+      "polygon": false
+    },
+    {
+      "id": "hH2GrIVh7qvXfiyeJx6nY",
+      "type": "rectangle",
+      "x": 134.52783235169488,
+      "y": -4427.977085534618,
+      "width": 98.6666259765625,
+      "height": 387.3333282470703,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#ffd8a8",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b5z",
+      "roundness": {
+        "type": 3
+      },
+      "seed": 172457576,
+      "version": 1708,
+      "versionNonce": 53730328,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "type": "text",
+          "id": "ePkm7ZfnSP9vy2XHPO8f2"
+        },
+        {
+          "id": "SWcymo6wbHVC136hzYueC",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "ePkm7ZfnSP9vy2XHPO8f2",
+      "type": "text",
+      "x": 142.56517060853082,
+      "y": -4254.310421411083,
+      "width": 82.59194946289062,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#99e9f2",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b60",
+      "roundness": null,
+      "seed": 2016591384,
+      "version": 1495,
+      "versionNonce": 764451096,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false,
+      "text": "Multi-Head\nAttention",
+      "fontSize": 16,
+      "fontFamily": 6,
+      "textAlign": "center",
+      "verticalAlign": "middle",
+      "containerId": "hH2GrIVh7qvXfiyeJx6nY",
+      "originalText": "Multi-Head\nAttention",
+      "autoResize": true,
+      "lineHeight": 1.25
+    },
+    {
+      "id": "TgkZ-QvwcKoBmq3Rdkadl",
+      "type": "ellipse",
+      "x": 58.52783235169488,
+      "y": -4242.64371151118,
+      "width": 16.666671752929688,
+      "height": 16.666671752929688,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b63",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 560598376,
+      "version": 1295,
+      "versionNonce": 1163866904,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "SWcymo6wbHVC136hzYueC",
+          "type": "arrow"
+        },
+        {
+          "id": "qYp9NZApzebkTwUsvSM2U",
+          "type": "arrow"
+        },
+        {
+          "id": "dNL7qxGgOdmlBR-7IFoLZ",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "60y0-mQdHwER_bMc64P8u",
+      "type": "ellipse",
+      "x": 397.19451936341363,
+      "y": -4242.310368005321,
+      "width": 16.666671752929688,
+      "height": 16.666671752929688,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b63V",
+      "roundness": {
+        "type": 2
+      },
+      "seed": 636099352,
+      "version": 1363,
+      "versionNonce": 1350625048,
+      "isDeleted": false,
+      "boundElements": [
+        {
+          "id": "SvYwxQkanVa1UztbccK9C",
+          "type": "arrow"
+        },
+        {
+          "id": "wuiWFZjLlxiS3yAZ7V4Zh",
+          "type": "arrow"
+        },
+        {
+          "id": "r8fBIQFIhmvEJeSmIiy6F",
+          "type": "arrow"
+        }
+      ],
+      "updated": 1763623326128,
+      "link": null,
+      "locked": false
+    },
+    {
+      "id": "SWcymo6wbHVC136hzYueC",
+      "type": "arrow",
+      "x": 80.19412909942253,
+      "y": -4234.410375634716,
+      "width": 49.33370325227236,
+      "height": 0.0000457763671875,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b64",
+      "roundness": null,
+      "seed": 467242600,
+      "version": 3469,
+      "versionNonce": 1932040984,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          49.33370325227236,
+          -0.0000457763671875
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "TgkZ-QvwcKoBmq3Rdkadl",
+        "focus": -0.011998071416995488,
+        "gap": 5.000000000000015,
+        "fixedPoint": [
+          1.2999774081420374,
+          0.4940000018310323
+        ]
+      },
+      "endBinding": {
+        "elementId": "hH2GrIVh7qvXfiyeJx6nY",
+        "focus": 0.00051668598924121,
+        "gap": 5,
+        "fixedPoint": [
+          -0.05067569657431796,
+          0.4997418244372285
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "qYp9NZApzebkTwUsvSM2U",
+      "type": "arrow",
+      "x": 66.7611682281597,
+      "y": -4247.643336505978,
+      "width": 245.6666030883789,
+      "height": 220.33374902863943,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b65",
+      "roundness": null,
+      "seed": 2027244136,
+      "version": 3515,
+      "versionNonce": 1586853912,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -220.33374902863943
+        ],
+        [
+          245.6666030883789,
+          -220.33374902863943
+        ],
+        [
+          245.6666030883789,
+          -185.33374902863943
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "TgkZ-QvwcKoBmq3Rdkadl",
+        "focus": -0.011999996337913228,
+        "gap": 5.0000000000001235,
+        "fixedPoint": [
+          0.49400000183105447,
+          -0.2999774081420442
+        ]
+      },
+      "endBinding": {
+        "elementId": "nnkd9eKyziuyI-R_5wtuq",
+        "focus": 1.0258175562770608,
+        "gap": 5,
+        "fixedPoint": [
+          0.4989864860685137,
+          -0.012908778138530398
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "SvYwxQkanVa1UztbccK9C",
+      "type": "arrow",
+      "x": 366.8610843048199,
+      "y": -4234.410421411083,
+      "width": 25.33381006379581,
+      "height": 0.3333892822265625,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b66",
+      "roundness": null,
+      "seed": 1715152232,
+      "version": 3449,
+      "versionNonce": 1650373912,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          25.33381006379581,
+          0.3333892822265625
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "nnkd9eKyziuyI-R_5wtuq",
+        "focus": 0.006820089017091293,
+        "gap": 5,
+        "fixedPoint": [
+          1.050675696574318,
+          0.4997418244372285
+        ]
+      },
+      "endBinding": {
+        "elementId": "60y0-mQdHwER_bMc64P8u",
+        "focus": 0.05271271061318939,
+        "gap": 5.000000000000001,
+        "fixedPoint": [
+          -0.29997740814203655,
+          0.4940000018310323
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "wuiWFZjLlxiS3yAZ7V4Zh",
+      "type": "arrow",
+      "x": 418.8608161111413,
+      "y": -4234.077032128856,
+      "width": 31.333642217116108,
+      "height": 0.3333892822265625,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b68",
+      "roundness": null,
+      "seed": 762980200,
+      "version": 3449,
+      "versionNonce": 1945653784,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          31.333642217116108,
+          -0.3333892822265625
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "60y0-mQdHwER_bMc64P8u",
+        "focus": -0.04507935056884717,
+        "gap": 5.000000000000015,
+        "fixedPoint": [
+          1.2999774081420374,
+          0.4940000018310323
+        ]
+      },
+      "endBinding": {
+        "elementId": "tiohoxBMlZbcuk5XTBzWs",
+        "focus": -0.005422863970360162,
+        "gap": 5,
+        "fixedPoint": [
+          -0.05067569657431796,
+          0.4997418244372285
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "r8fBIQFIhmvEJeSmIiy6F",
+      "type": "arrow",
+      "x": 405.42785523987845,
+      "y": -4247.309993000119,
+      "width": 223.7667251586914,
+      "height": 220.6670925344988,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b69",
+      "roundness": null,
+      "seed": 1437943400,
+      "version": 3531,
+      "versionNonce": 978734872,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623326129,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -220.6670925344988
+        ],
+        [
+          223.7667251586914,
+          -220.6670925344988
+        ],
+        [
+          223.7667251586914,
+          -185.6670925344988
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "60y0-mQdHwER_bMc64P8u",
+        "focus": -0.011999996337860365,
+        "gap": 5.0000000000001235,
+        "fixedPoint": [
+          0.49400000183105447,
+          -0.2999774081420442
+        ]
+      },
+      "endBinding": {
+        "elementId": "xfCRpMJkhJRB0VjTfVaXZ",
+        "focus": 1.025817556277061,
+        "gap": 5,
+        "fixedPoint": [
+          0.4425691934819375,
+          -0.012908778138530398
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "dNL7qxGgOdmlBR-7IFoLZ",
+      "type": "arrow",
+      "x": -29.38494107159535,
+      "y": -4235.382491924488,
+      "width": 82.91314842849232,
+      "height": 0.9721162897722024,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b6B",
+      "roundness": null,
+      "seed": 789025128,
+      "version": 105,
+      "versionNonce": 1221308184,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623634309,
+      "link": null,
+      "locked": false,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          82.91314842849232,
+          0.9721162897722024
+        ]
+      ],
+      "lastCommittedPoint": null,
+      "startBinding": {
+        "elementId": "nH8q6QHhLgNVl54oJ8G2N",
+        "focus": -0.00046583846516854506,
+        "gap": 5,
+        "fixedPoint": [
+          1.053571440249076,
+          0.4997670807674157
+        ]
+      },
+      "endBinding": {
+        "elementId": "TgkZ-QvwcKoBmq3Rdkadl",
+        "focus": 0.011999996337870595,
+        "gap": 4.9999999999999725,
+        "fixedPoint": [
+          -0.29997740814203483,
+          0.4940000018310323
+        ]
+      },
+      "startArrowhead": null,
+      "endArrowhead": "arrow",
+      "elbowed": true,
+      "fixedSegments": null,
+      "startIsSpecial": null,
+      "endIsSpecial": null
+    },
+    {
+      "id": "Ee7gn9wmYXY7QSjAsBC_3",
+      "type": "text",
+      "x": 270.7658694610699,
+      "y": -4520.072431167989,
+      "width": 230.87998962402344,
+      "height": 23.33334350585938,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#f8f9fa",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b6C",
+      "roundness": null,
+      "seed": 945232920,
+      "version": 272,
+      "versionNonce": 303346792,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1763623838255,
+      "link": null,
+      "locked": false,
+      "text": "(Transformer Encoder, 12×)",
+      "fontSize": 18.666674804687503,
+      "fontFamily": 6,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "(Transformer Encoder, 12×)",
+      "autoResize": true,
+      "lineHeight": 1.25
+    }
+  ],
+  "appState": {
+    "gridSize": 20,
+    "gridStep": 5,
+    "gridModeEnabled": false,
+    "viewBackgroundColor": "#ffffff",
+    "lockedMultiSelections": {}
+  },
+  "files": {}
+}

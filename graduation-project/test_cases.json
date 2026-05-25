@@ -1,0 +1,1857 @@
+{
+  "test_cases": [
+    {
+      "query": "无穷大加1等于多少",
+      "segment_ids": [1],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "光速不变原理是什么",
+      "segment_ids": [1],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "什么是参考系",
+      "segment_ids": [2],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "运动为什么是相对的",
+      "segment_ids": [2],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "四维时空中的世界线是什么",
+      "segment_ids": [3],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "如何用时空图表示静止和运动",
+      "segment_ids": [3],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "伽利略变换是什么",
+      "segment_ids": [4],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "参考系切换时如何让运动物体看起来静止",
+      "segment_ids": [4],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "为什么光速在所有参考系中都一样",
+      "segment_ids": [5],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "伽利略变换在光速面前有什么问题",
+      "segment_ids": [5],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "洛伦兹变换是什么",
+      "segment_ids": [6],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "为什么需要扭曲时空图来保持光速不变",
+      "segment_ids": [6],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "狭义相对论中的时间膨胀效应",
+      "segment_ids": [7],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "长度收缩是怎么回事",
+      "segment_ids": [7],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "洛伦兹变换和地图旋转有什么相似之处",
+      "segment_ids": [8],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "什么是时空间隔",
+      "segment_ids": [8],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "快度是什么",
+      "segment_ids": [9],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "为什么有质量的物体无法达到光速",
+      "segment_ids": [9],
+      "video_id": 1,
+      "context": {}
+    },
+    {
+      "query": "Python为什么成为最流行的编程语言？",
+      "segment_ids": [11],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python的创始人是谁？",
+      "segment_ids": [12],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "ABC语言对Python有什么影响？",
+      "segment_ids": [13],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "ABC语言有哪些主要缺点？",
+      "segment_ids": [14],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python是在什么时候被创造的？名字来源是什么？",
+      "segment_ids": [15],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python为什么使用缩进而不是花括号？",
+      "segment_ids": [16],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python 0.9.0版本包含了哪些核心特性？",
+      "segment_ids": [17],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python早期是如何被开源和传播的？",
+      "segment_ids": [18],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python 1.0.0版本新增了哪些功能？",
+      "segment_ids": [19],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "谁提出了Python之禅？",
+      "segment_ids": [20],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Tim Peters还发明了什么算法？",
+      "segment_ids": [21],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python 2.0引入了哪些重要特性？",
+      "segment_ids": [22],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python 3.0为什么不是向后兼容的？",
+      "segment_ids": [23],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python 2和3在语法上有哪些关键区别？",
+      "segment_ids": [25],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python流行的主要原因有哪些？",
+      "segment_ids": [26],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "Python的热度什么时候开始迅猛增长？",
+      "segment_ids": [27],
+      "video_id": 2,
+      "context": {}
+    },
+    {
+      "query": "猴子为什么不愿意坐下来学习？",
+      "segment_ids": [30],
+      "video_id": 3,
+      "context": {}
+    },
+    {
+      "query": "视频提出了什么核心矛盾？",
+      "segment_ids": [31],
+      "video_id": 3,
+      "context": {}
+    },
+    {
+      "query": "多巴胺的作用是什么？",
+      "segment_ids": [32],
+      "video_id": 3,
+      "context": {}
+    },
+    {
+      "query": "老鼠实验说明了多巴胺的什么作用？",
+      "segment_ids": [33],
+      "video_id": 3,
+      "context": {}
+    },
+    {
+      "query": "什么是多巴胺耐受？",
+      "segment_ids": [34],
+      "video_id": 3,
+      "context": {}
+    },
+    {
+      "query": "多巴胺戒断法有哪些方式？",
+      "segment_ids": [35],
+      "video_id": 3,
+      "context": {}
+    },
+    {
+      "query": "如何建立健康的奖励系统？",
+      "segment_ids": [36],
+      "video_id": 3,
+      "context": {}
+    },
+    {
+      "query": "有哪些技巧可以智胜猴子大脑？",
+      "segment_ids": [37],
+      "video_id": 3,
+      "context": {}
+    },
+    {
+      "query": "研究人员如何训练老鼠对苯乙酮产生恐惧？",
+      "segment_ids": [40],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "训练后的老鼠对苯乙酮气味有什么生理变化？",
+      "segment_ids": [41],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "受过训练的老鼠的后代对苯乙酮有何反应？",
+      "segment_ids": [42],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "为什么幼崽会继承父亲通过学习获得的恐惧反应？",
+      "segment_ids": [43],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "恐惧训练如何影响老鼠的基因表达？",
+      "segment_ids": [44],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "什么是表观遗传标记？",
+      "segment_ids": [45],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "为什么相同DNA的细胞会有不同功能？",
+      "segment_ids": [46],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "老鼠学会害怕水果气味时，哪个基因被激活了？",
+      "segment_ids": [47],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "调整后的精子细胞如何影响下一代老鼠？",
+      "segment_ids": [48],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "瑞典伊瓦卡利克斯的饥荒对后代健康有何影响？",
+      "segment_ids": [49],
+      "video_id": 4,
+      "context": {}
+    },
+    {
+      "query": "刘谦在春晚表演的第一个魔术用了哪些道具？",
+      "segment_ids": [53],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "动画如何验证刘谦魔术在所有初始排列下都成立？",
+      "segment_ids": [54],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "为什么需要从逻辑上理解魔术原理而不仅是穷举？",
+      "segment_ids": [55],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "魔术中杯子、筷子和勺子的移动规律是什么？",
+      "segment_ids": [56],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "这个魔术的巧妙之处体现在哪里？",
+      "segment_ids": [57],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "左手一定是勺子吗？视频如何纠正这个误解？",
+      "segment_ids": [59],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "如果交换杯子的步骤不在最后，魔术还能成功吗？",
+      "segment_ids": [60],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "刘谦第二个魔术中嘉宾选出了哪三个元素？",
+      "segment_ids": [61],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "魔术小册子的道具玄机是什么？",
+      "segment_ids": [63],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "刘谦如何自然地完成“蛇”字魔术的呈现？",
+      "segment_ids": [64],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "刘谦为何不让女嘉宾撕正面的纸？",
+      "segment_ids": [65],
+      "video_id": 5,
+      "context": {}
+    },
+    {
+      "query": "RAG技术是什么？它的核心原理是什么？",
+      "segment_ids": [327],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "为什么大模型难以直接处理整本产品手册？",
+      "segment_ids": [329],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "产品手册过长会给大模型带来哪些具体问题？",
+      "segment_ids": [330],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "RAG的基本运行流程是怎样的？",
+      "segment_ids": [331],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "RAG流程分为哪两个主要阶段？各自包含哪些步骤？",
+      "segment_ids": [332],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "RAG中如何对长文档进行分片？有哪些常见方式？",
+      "segment_ids": [333],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "索引环节包含哪两个核心步骤？",
+      "segment_ids": [334],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "向量在RAG中是什么？",
+      "segment_ids": [335],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "Embedding如何将文本转换为向量？",
+      "segment_ids": [336],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "向量数据库的作用是什么？它存储哪些信息？",
+      "segment_ids": [337],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "召回环节是如何工作的？",
+      "segment_ids": [338],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "向量数据库如何通过相似度计算完成召回？",
+      "segment_ids": [339],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "常用的向量相似度计算方法有哪些？",
+      "segment_ids": [340],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "重排环节的作用是什么？",
+      "segment_ids": [341],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "召回和重排在速度、成本和准确率上有何区别？",
+      "segment_ids": [342],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "生成环节是如何利用问题和片段生成最终答案的？",
+      "segment_ids": [343],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "RAG整体流程中准备部分和回答部分分别包含哪些步骤？",
+      "segment_ids": [344],
+      "video_id": 7,
+      "context": {}
+    },
+    {
+      "query": "大模型的核心局限是什么？",
+      "segment_ids": [347],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "什么是AI Agent？",
+      "segment_ids": [348],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "AI Agent有哪些类型？",
+      "segment_ids": [349],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "ReAct运行模式的基本流程是什么？",
+      "segment_ids": [350],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "ReAct模式的实现依赖什么？模型本身是否天生支持？",
+      "segment_ids": [351],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "什么是系统提示词？它的作用是什么？",
+      "segment_ids": [352],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "一个完整的ReAct系统提示词包含哪五个部分？",
+      "segment_ids": [353],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "如何在DeepSeek中应用ReAct系统提示词？",
+      "segment_ids": [354],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "实现ReAct Agent的关键是什么？",
+      "segment_ids": [355],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "Agent如何执行写贪吃蛇游戏任务？",
+      "segment_ids": [357],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "如何验证Agent生成的贪吃蛇游戏是否成功？",
+      "segment_ids": [358],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "ReAct Agent由哪三部分组成？",
+      "segment_ids": [360],
+      "video_id": 8,
+      "context": {}
+    },
+    {
+      "query": "论文的核心思想是什么？",
+      "segment_ids": [405],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "模型在翻译任务上取得了多少BLEU分数？",
+      "segment_ids": [407],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "模型的编码器和解码器各由多少个相同层堆叠而成？",
+      "segment_ids": [414],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "Scaled Dot-Product Attention的计算步骤包括哪些？",
+      "segment_ids": [418],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "多头注意力的数学公式是什么？",
+      "segment_ids": [421],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "中位置编码使用什么函数生成？",
+      "segment_ids": [427],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "在训练模型中，使用了多少块P100 GPU？",
+      "segment_ids": [432],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "模型使用了哪种优化器和学习率调度策略？",
+      "segment_ids": [433],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "论文指出自注意力机制相比RNN和卷积在哪些方面有优势？",
+      "segment_ids": [429],
+      "video_id": 9,
+      "context": {}
+    },
+    {
+      "query": "广西‘三月三’节日与哪个文化符号相关？",
+      "segment_ids": [438],
+      "video_id": 10,
+      "context": {}
+    },
+    {
+      "query": "德天瀑布和乐业天坑群属于广西的哪类景观？",
+      "segment_ids": [439],
+      "video_id": 10,
+      "context": {}
+    },
+    {
+      "query": "广西的海岸线长度是多少公里？",
+      "segment_ids": [440],
+      "video_id": 10,
+      "context": {}
+    },
+    {
+      "query": "南宁平西夜市有哪些代表性的广西小吃？",
+      "segment_ids": [441],
+      "video_id": 10,
+      "context": {}
+    },
+    {
+      "query": "侗族大歌和壮族抢花炮属于什么级别的非物质文化遗产？",
+      "segment_ids": [442],
+      "video_id": 10,
+      "context": {}
+    },
+    {
+      "query": "龙脊梯田被认定为什么级别的农业文化遗产？",
+      "segment_ids": [443],
+      "video_id": 10,
+      "context": {}
+    },
+    {
+      "query": "广西的平陆运河目前处于什么状态？",
+      "segment_ids": [444],
+      "video_id": 10,
+      "context": {}
+    },
+    {
+      "query": "桂林被称为中国什么类型的‘第一城’？",
+      "segment_ids": [445],
+      "video_id": 11,
+      "context": {}
+    },
+    {
+      "query": "漓江属于哪个水系？",
+      "segment_ids": [446],
+      "video_id": 11,
+      "context": {}
+    },
+    {
+      "query": "桂林著名的芦笛岩和银子岩属于什么类型的自然景观？",
+      "segment_ids": [447],
+      "video_id": 11,
+      "context": {}
+    },
+    {
+      "query": "象鼻山的高度是多少米？",
+      "segment_ids": [448],
+      "video_id": 11,
+      "context": {}
+    },
+    {
+      "query": "龙脊梯田位于哪个县？",
+      "segment_ids": [449],
+      "video_id": 11,
+      "context": {}
+    },
+    {
+      "query": "独秀峰王城景区曾是哪个王府的所在地？",
+      "segment_ids": [450],
+      "video_id": 11,
+      "context": {}
+    },
+    {
+      "query": "阳朔西街从哪个世纪末开始成为商业中心？",
+      "segment_ids": [451],
+      "video_id": 11,
+      "context": {}
+    },
+    {
+      "query": "第五套人民币20元纸币背面的图案取景于哪个古镇？",
+      "segment_ids": [452],
+      "video_id": 11,
+      "context": {}
+    },
+    {
+      "query": "制作糖醋排骨时，应选用猪的哪几根肋骨？",
+      "segment_ids": [458],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "周老师推荐用于家庭制作糖醋排骨的醋是什么类型？",
+      "segment_ids": [459],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "炸糖醋排骨时，油量应为排骨重量的多少倍？",
+      "segment_ids": [465],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "周老师判断油温八成热的依据是什么？",
+      "segment_ids": [465],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "糖醋排骨收汁过程中，‘铜钱泡’代表什么阶段？",
+      "segment_ids": [473],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "糖醋汁中糖的用量应为醋的多少比例以上？",
+      "segment_ids": [471],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "周老师给他的糖醋排骨起的菜名是什么？",
+      "segment_ids": [474],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "制作糖醋排骨前，排骨需要经过什么预处理以防止肉质变老？",
+      "segment_ids": [462],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "周老师用什么工具快速吹干排骨表面水分？",
+      "segment_ids": [464],
+      "video_id": 12,
+      "context": {}
+    },
+    {
+      "query": "糖醋排骨炖煮的标准时间是多少分钟？",
+      "segment_ids": [481],
+      "video_id": 12,
+      "context": {}
+    },
+
+    {
+      "query": "刚才那个车的例子还能再讲一遍吗？",
+      "segment_ids": [2, 4],
+      "video_id": 1,
+      "context": {
+        "segment_id": 7,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 2, "progress": 1},
+          {"segment_id": 3, "progress": 1},
+          {"segment_id": 5, "progress": 0.2}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "有没有更直观的理解方式？",
+      "segment_ids": [8, 3],
+      "video_id": 1,
+      "context": {
+        "segment_id": 6,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 4, "progress": 0.4},
+          {"segment_id": 5, "progress": 0.95}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "这个旋转的图是啥意思？",
+      "segment_ids": [8, 9],
+      "video_id": 1,
+      "context": {
+        "segment_id": 2,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 1, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "刚才那个说时间会变慢的地方，能再讲一遍吗？",
+      "segment_ids": [5, 6],
+      "video_id": 1,
+      "context": {
+        "segment_id": 7,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 1, "progress": 1.0},
+          {"segment_id": 2, "progress": 1.0},
+          {"segment_id": 3, "progress": 1.0},
+          {"segment_id": 4, "progress": 1.0},
+          {"segment_id": 5, "progress": 1.0},
+          {"segment_id": 6, "progress": 1.0},
+          {"segment_id": 7, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "为什么光速不能叠加？前面好像提过，但没太听懂。",
+      "segment_ids": [5, 6, 9],
+      "video_id": 1,
+      "context": {
+        "segment_id": 6,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 1, "progress": 1.0},
+          {"segment_id": 5, "progress": 1.0},
+          {"segment_id": 6, "progress": 0.8}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "那个把时空图扭来扭去的操作叫什么来着？",
+      "segment_ids": [6, 8, 4],
+      "video_id": 1,
+      "context": {
+        "segment_id": 8,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 3, "progress": 1.0},
+          {"segment_id": 4, "progress": 1.0},
+          {"segment_id": 6, "progress": 1.0},
+          {"segment_id": 8, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "汽车变短那段是不是跟时间变慢一起出现的？我想再看看。",
+      "segment_ids": [7, 6, 5],
+      "video_id": 1,
+      "context": {
+        "segment_id": 9,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 1, "progress": 1.0},
+          {"segment_id": 7, "progress": 1.0},
+          {"segment_id": 9, "progress": 0.1}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "前面用地图旋转打比方的地方，能再放一下吗？",
+      "segment_ids": [8, 3, 4],
+      "video_id": 1,
+      "context": {
+        "segment_id": 8,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 3, "progress": 1.0},
+          {"segment_id": 4, "progress": 1.0},
+          {"segment_id": 8, "progress": 0.9}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "后来呢？",
+      "segment_ids": [15, 16, 17],
+      "video_id": 2,
+      "context": {
+        "segment_id": 14,
+        "progress": 0.85,
+        "history": [
+          {"segment_id": 11, "progress": 1.0},
+          {"segment_id": 12, "progress": 1.0},
+          {"segment_id": 13, "progress": 1.0},
+          {"segment_id": 14, "progress": 0.85}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "那个‘人生苦短’的梗是怎么来的？",
+      "segment_ids": [12, 28, 20],
+      "video_id": 2,
+      "context": {
+        "segment_id": 18,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 11, "progress": 1.0},
+          {"segment_id": 12, "progress": 1.0},
+          {"segment_id": 17, "progress": 1.0},
+          {"segment_id": 18, "progress": 0.6}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "Python名字是不是跟蛇有关？",
+      "segment_ids": [15, 12],
+      "video_id": 2,
+      "context": {
+        "segment_id": 26,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 11, "progress": 1.0},
+          {"segment_id": 12, "progress": 1.0},
+          {"segment_id": 15, "progress": 0.9},
+          {"segment_id": 24, "progress": 1.0},
+          {"segment_id": 26, "progress": 0.6}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "2和3到底差在哪？",
+      "segment_ids": [25, 24, 23],
+      "video_id": 2,
+      "context": {
+        "segment_id": 13,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 11, "progress": 1.0},
+          {"segment_id": 12, "progress": 1.0},
+          {"segment_id": 13, "progress": 0.2},
+          {"segment_id": 23, "progress": 1.0},
+          {"segment_id": 25, "progress": 0.7}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "Python最早是给啥系统写的？",
+      "segment_ids": [14, 17],
+      "video_id": 2,
+      "context": {
+        "segment_id": 27,
+        "progress": 0.85,
+        "history": [
+          {"segment_id": 11, "progress": 1.0},
+          {"segment_id": 14, "progress": 1.0},
+          {"segment_id": 17, "progress": 0.6},
+          {"segment_id": 27, "progress": 0.85}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "那个排序算法是谁写的来着？",
+      "segment_ids": [21, 20],
+      "video_id": 2,
+      "context": {
+        "segment_id": 28,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 11, "progress": 1.0},
+          {"segment_id": 12, "progress": 1.0},
+          {"segment_id": 20, "progress": 0.8},
+          {"segment_id": 21, "progress": 1.0},
+          {"segment_id": 28, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "刚才说的那个‘香蕉币’是啥来着？",
+      "segment_ids": [37, 36, 31],
+      "video_id": 3,
+      "context": {
+        "segment_id": 29,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 37, "progress": 0.9},
+          {"segment_id": 36, "progress": 1.0},
+          {"segment_id": 35, "progress": 0.7},
+          {"segment_id": 29, "progress": 0.3}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "有没有什么办法能让我坚持下去？",
+      "segment_ids": [37, 36, 35],
+      "video_id": 3,
+      "context": {
+        "segment_id": 30,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 30, "progress": 0.6},
+          {"segment_id": 31, "progress": 1.0},
+          {"segment_id": 32, "progress": 0.8},
+          {"segment_id": 33, "progress": 0.4}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "那个老鼠实验说明啥了？",
+      "segment_ids": [33, 32, 34],
+      "video_id": 3,
+      "context": {
+        "segment_id": 38,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 29, "progress": 1.0},
+          {"segment_id": 30, "progress": 1.0},
+          {"segment_id": 31, "progress": 1.0},
+          {"segment_id": 32, "progress": 1.0},
+          {"segment_id": 33, "progress": 1.0},
+          {"segment_id": 38, "progress": 0.1}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "为什么我明明知道该学习，就是不想动？",
+      "segment_ids": [31, 30, 34],
+      "video_id": 3,
+      "context": {
+        "segment_id": 35,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 29, "progress": 1.0},
+          {"segment_id": 30, "progress": 1.0},
+          {"segment_id": 31, "progress": 1.0},
+          {"segment_id": 35, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "怎么让猴子喜欢上学习啊？",
+      "segment_ids": [35, 36, 37],
+      "video_id": 3,
+      "context": {
+        "segment_id": 30,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 29, "progress": 1.0},
+          {"segment_id": 30, "progress": 0.1}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "猴子为啥宁愿打扫也不学习？",
+      "segment_ids": [30, 31, 34],
+      "video_id": 3,
+      "context": {
+        "segment_id": 35,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 29, "progress": 1.0},
+          {"segment_id": 30, "progress": 1.0},
+          {"segment_id": 34, "progress": 1.0},
+          {"segment_id": 35, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "有哪些小技巧能骗过猴子？",
+      "segment_ids": [37, 36, 35],
+      "video_id": 3,
+      "context": {
+        "segment_id": 31,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 29, "progress": 1.0},
+          {"segment_id": 30, "progress": 1.0},
+          {"segment_id": 31, "progress": 0.4}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "老鼠怕橙子味？",
+      "segment_ids": [40, 41, 42],
+      "video_id": 4,
+      "context": {
+        "segment_id": 52,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 48, "progress": 1.0},
+          {"segment_id": 49, "progress": 0.5},
+          {"segment_id": 52, "progress": 0.6}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "挨饿的爷爷影响孙子？",
+      "segment_ids": [49, 50, 48],
+      "video_id": 4,
+      "context": {
+        "segment_id": 40,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 40, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "DNA开关是啥？",
+      "segment_ids": [45, 46, 47],
+      "video_id": 4,
+      "context": {
+        "segment_id": 42,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 40, "progress": 1.0},
+          {"segment_id": 41, "progress": 1.0},
+          {"segment_id": 42, "progress": 0.1}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "精子也能传记忆？",
+      "segment_ids": [47, 48, 44],
+      "video_id": 4,
+      "context": {
+        "segment_id": 50,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 49, "progress": 1.0},
+          {"segment_id": 50, "progress": 0.4}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "后天学会的能遗传吗？",
+      "segment_ids": [42, 43, 44],
+      "video_id": 4,
+      "context": {
+        "segment_id": 46,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 45, "progress": 1.0},
+          {"segment_id": 46, "progress": 0.8}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "刚才那个杯子总到右边的原理，能再说说吗？",
+      "segment_ids": [55, 56, 60],
+      "video_id": 5,
+      "context": {
+        "segment_id": 65,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 54, "progress": 1.0},
+          {"segment_id": 65, "progress": 0.3}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "是不是有个地方说左手不一定是勺子？",
+      "segment_ids": [59, 57],
+      "video_id": 5,
+      "context": {
+        "segment_id": 61,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 54, "progress": 1.0},
+          {"segment_id": 57, "progress": 1.0},
+          {"segment_id": 61, "progress": 0.8}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "那个小册子怎么控制人选的？",
+      "segment_ids": [63, 65],
+      "video_id": 5,
+      "context": {
+        "segment_id": 66,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 61, "progress": 1.0},
+          {"segment_id": 62, "progress": 1.0},
+          {"segment_id": 66, "progress": 0.1}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "杯子往右推的那个更简单的版本……怎么说来着？",
+      "segment_ids": [58, 56],
+      "video_id": 5,
+      "context": {
+        "segment_id": 64,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 56, "progress": 1.0},
+          {"segment_id": 64, "progress": 0.6}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "这个魔术能不能推广到更多东西？",
+      "segment_ids": [60, 58, 56],
+      "video_id": 5,
+      "context": {
+        "segment_id": 62,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 54, "progress": 1.0},
+          {"segment_id": 56, "progress": 1.0},
+          {"segment_id": 62, "progress": 0.4}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "是不是有个地方说要先粗筛再精挑？",
+      "segment_ids": [341, 342, 332],
+      "video_id": 7,
+      "context": {
+        "segment_id": 329,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 327, "progress": 1.0},
+          {"segment_id": 332, "progress": 1.0},
+          {"segment_id": 342, "progress": 1.0},
+          {"segment_id": 329, "progress": 0.6}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "向量数据库存的不只是数字对吧？",
+      "segment_ids": [337, 334, 339],
+      "video_id": 7,
+      "context": {
+        "segment_id": 345,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 334, "progress": 1.0},
+          {"segment_id": 337, "progress": 1.0},
+          {"segment_id": 345, "progress": 0.8}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "余弦相似度是干啥用的？有点忘了……",
+      "segment_ids": [340, 339, 336],
+      "video_id": 7,
+      "context": {
+        "segment_id": 333,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 328, "progress": 1.0},
+          {"segment_id": 340, "progress": 1.0},
+          {"segment_id": 333, "progress": 0.4}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "为啥不能直接把整个手册喂给大模型？",
+      "segment_ids": [329, 330, 331],
+      "video_id": 7,
+      "context": {
+        "segment_id": 343,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 327, "progress": 1.0},
+          {"segment_id": 329, "progress": 1.0},
+          {"segment_id": 330, "progress": 1.0},
+          {"segment_id": 343, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "刚才那段说模型怎么干活的，能再看看吗？",
+      "segment_ids": [350, 360, 361],
+      "video_id": 8,
+      "context": {
+        "segment_id": 367,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 350, "progress": 1.0},
+          {"segment_id": 353, "progress": 0.8},
+          {"segment_id": 367, "progress": 0.3}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "之前提过那个能自己写代码的东西叫啥来着？",
+      "segment_ids": [349, 357, 358],
+      "video_id": 8,
+      "context": {
+        "segment_id": 346,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 349, "progress": 1.0},
+          {"segment_id": 357, "progress": 1.0},
+          {"segment_id": 346, "progress": 0.6}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "它说模型要靠什么才能动手做事？",
+      "segment_ids": [348, 352, 355],
+      "video_id": 8,
+      "context": {
+        "segment_id": 366,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 348, "progress": 1.0},
+          {"segment_id": 352, "progress": 0.9},
+          {"segment_id": 366, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "那个分步骤做的流程叫啥？想不起来了",
+      "segment_ids": [350, 362, 365],
+      "video_id": 8,
+      "context": {
+        "segment_id": 347,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 350, "progress": 1.0},
+          {"segment_id": 362, "progress": 1.0}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "提示词里都写了些啥？有点记混了",
+      "segment_ids": [352, 353, 354],
+      "video_id": 8,
+      "context": {
+        "segment_id": 364,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 352, "progress": 1.0},
+          {"segment_id": 353, "progress": 1.0},
+          {"segment_id": 354, "progress": 1.0},
+          {"segment_id": 364, "progress": 0.4}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "后面那个会改计划的Agent是怎么弄的？",
+      "segment_ids": [363, 364, 366],
+      "video_id": 8,
+      "context": {
+        "segment_id": 351,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 363, "progress": 1.0},
+          {"segment_id": 364, "progress": 1.0},
+          {"segment_id": 351, "progress": 0.8}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "一开始说模型不能干啥？好像跟文件有关",
+      "segment_ids": [347, 348],
+      "video_id": 8,
+      "context": {
+        "segment_id": 365,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 347, "progress": 1.0},
+          {"segment_id": 348, "progress": 1.0},
+          {"segment_id": 365, "progress": 0.9}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "Agent是怎么跑起来的？代码那块",
+      "segment_ids": [355, 356, 359],
+      "video_id": 8,
+      "context": {
+        "segment_id": 349,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 355, "progress": 1.0},
+          {"segment_id": 356, "progress": 1.0},
+          {"segment_id": 359, "progress": 0.9},
+          {"segment_id": 349, "progress": 0.1}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "视频提到两种Agent干活的方式，能回顾下区别吗？",
+      "segment_ids": [350, 362, 363],
+      "video_id": 8,
+      "context": {
+        "segment_id": 367,
+        "progress": 0.95,
+        "history": [
+          {"segment_id": 350, "progress": 1.0},
+          {"segment_id": 362, "progress": 1.0},
+          {"segment_id": 363, "progress": 1.0},
+          {"segment_id": 367, "progress": 0.95}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "贪吃蛇那个例子，它怎么一步步写的？",
+      "segment_ids": [357, 358, 354],
+      "video_id": 8,
+      "context": {
+        "segment_id": 350,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 357, "progress": 1.0},
+          {"segment_id": 358, "progress": 1.0},
+          {"segment_id": 354, "progress": 0.7},
+          {"segment_id": 350, "progress": 0.3}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "刚才说的那个并行训练是在哪部分提的？",
+      "segment_ids": [410, 432],
+      "video_id": 9,
+      "context": {
+        "segment_id": 434,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 410, "progress": 0.8},
+          {"segment_id": 432, "progress": 1.0},
+          {"segment_id": 433, "progress": 1.0},
+          {"segment_id": 434, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "位置编码公式长啥样？",
+      "segment_ids": [427],
+      "video_id": 9,
+      "context": {
+        "segment_id": 437,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 427, "progress": 0.9},
+          {"segment_id": 430, "progress": 1.0},
+          {"segment_id": 437, "progress": 0.6}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "那个画矩阵的地方还能再看下吗？",
+      "segment_ids": [416, 415],
+      "video_id": 9,
+      "context": {
+        "segment_id": 435,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 415, "progress": 1.0},
+          {"segment_id": 416, "progress": 1.0},
+          {"segment_id": 435, "progress": 0.1}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "多头注意力的公式在哪写的？",
+      "segment_ids": [421, 419],
+      "video_id": 9,
+      "context": {
+        "segment_id": 408,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 419, "progress": 1.0},
+          {"segment_id": 421, "progress": 0.5},
+          {"segment_id": 434, "progress": 0.3},
+          {"segment_id": 408, "progress": 0.7}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "他们用几个GPU来着？",
+      "segment_ids": [410, 432],
+      "video_id": 9,
+      "context": {
+        "segment_id": 437,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 410, "progress": 0.6},
+          {"segment_id": 432, "progress": 1.0},
+          {"segment_id": 433, "progress": 1.0},
+          {"segment_id": 437, "progress": 0.1}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "编码器和解码器的结构区别在哪？",
+      "segment_ids": [423, 414, 417],
+      "video_id": 9,
+      "context": {
+        "segment_id": 406,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 414, "progress": 1.0},
+          {"segment_id": 417, "progress": 1.0},
+          {"segment_id": 423, "progress": 0.3},
+          {"segment_id": 406, "progress": 0.9}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "残差连接是在哪层加的？",
+      "segment_ids": [413, 414, 428],
+      "video_id": 9,
+      "context": {
+        "segment_id": 436,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 413, "progress": 1.0},
+          {"segment_id": 414, "progress": 0.9},
+          {"segment_id": 428, "progress": 1.0},
+          {"segment_id": 436, "progress": 0.8}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "warmup steps是多少来着？",
+      "segment_ids": [433, 431],
+      "video_id": 9,
+      "context": {
+        "segment_id": 409,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 431, "progress": 0.6},
+          {"segment_id": 433, "progress": 1.0},
+          {"segment_id": 409, "progress": 0.4}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "缩放点积注意力的图在哪？",
+      "segment_ids": [418, 420],
+      "video_id": 9,
+      "context": {
+        "segment_id": 434,
+        "progress": 0.5,
+        "history": [
+          {"segment_id": 418, "progress": 1.0},
+          {"segment_id": 420, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "为什么不用RNN了？",
+      "segment_ids": [406, 410, 429],
+      "video_id": 9,
+      "context": {
+        "segment_id": 435,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 406, "progress": 1.0},
+          {"segment_id": 410, "progress": 1.0},
+          {"segment_id": 429, "progress": 0.8}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "刚才看到那个酸的东西叫啥来着？",
+      "segment_ids": [441, 442],
+      "video_id": 10,
+      "context": {
+        "segment_id": 444,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 441, "progress": 0.8},
+          {"segment_id": 444, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "那个唱歌特别好听的民族是哪个？",
+      "segment_ids": [442, 439],
+      "video_id": 10,
+      "context": {
+        "segment_id": 438,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 442, "progress": 1.0},
+          {"segment_id": 438, "progress": 0.1}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "好像有海？在哪看到的来着……",
+      "segment_ids": [440, 444],
+      "video_id": 10,
+      "context": {
+        "segment_id": 443,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 440, "progress": 0.6},
+          {"segment_id": 443, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "梯田是哪个山弄的？好壮观",
+      "segment_ids": [443, 442, 439],
+      "video_id": 10,
+      "context": {
+        "segment_id": 441,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 439, "progress": 0.4},
+          {"segment_id": 442, "progress": 0.3},
+          {"segment_id": 443, "progress": 1.0},
+          {"segment_id": 441, "progress": 0.9}
+        ],
+        "access_method": "click"
+      }
+    },
+     {
+      "query": "刚才那个发光的洞在哪？",
+      "segment_ids": [447, 445],
+      "video_id": 11,
+      "context": {
+        "segment_id": 451,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 446, "progress": 1.0},
+          {"segment_id": 447, "progress": 0.8},
+          {"segment_id": 450, "progress": 0.6}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "之前看到的梯田还能回去看吗？",
+      "segment_ids": [449, 445],
+      "video_id": 11,
+      "context": {
+        "segment_id": 452,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 446, "progress": 1.0},
+          {"segment_id": 447, "progress": 1.0},
+          {"segment_id": 448, "progress": 1.0},
+          {"segment_id": 449, "progress": 0.9}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "象鼻山后面那段水路叫什么？",
+      "segment_ids": [448, 446, 452],
+      "video_id": 11,
+      "context": {
+        "segment_id": 449,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 446, "progress": 1.0},
+          {"segment_id": 447, "progress": 1.0},
+          {"segment_id": 448, "progress": 1.0}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "开头提到的米粉是在哪段讲的？",
+      "segment_ids": [445, 450],
+      "video_id": 11,
+      "context": {
+        "segment_id": 451,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 446, "progress": 1.0},
+          {"segment_id": 447, "progress": 1.0},
+          {"segment_id": 449, "progress": 1.0}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "那个有老街的古镇是不是快到了？",
+      "segment_ids": [452, 451],
+      "video_id": 11,
+      "context": {
+        "segment_id": 448,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 446, "progress": 1.0},
+          {"segment_id": 447, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "那个吹风机步骤是在哪段？",
+      "segment_ids": [464, 462],
+      "video_id": 12,
+      "context": {
+        "segment_id": 475,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 453, "progress": 1.0},
+          {"segment_id": 454, "progress": 1.0},
+          {"segment_id": 456, "progress": 1.0},
+          {"segment_id": 457, "progress": 1.0},
+          {"segment_id": 458, "progress": 1.0},
+          {"segment_id": 462, "progress": 1.0},
+          {"segment_id": 464, "progress": 0.9}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "最便宜的醋是在市场哪块儿挑的？",
+      "segment_ids": [459, 457],
+      "video_id": 12,
+      "context": {
+        "segment_id": 481,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 453, "progress": 1.0},
+          {"segment_id": 454, "progress": 1.0},
+          {"segment_id": 455, "progress": 1.0},
+          {"segment_id": 456, "progress": 1.0},
+          {"segment_id": 457, "progress": 1.0},
+          {"segment_id": 459, "progress": 1.0}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "周老师说的‘鱼眼泡’是收汁的时候吧？",
+      "segment_ids": [473, 472, 470],
+      "video_id": 12,
+      "context": {
+        "segment_id": 466,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 453, "progress": 1.0},
+          {"segment_id": 454, "progress": 1.0},
+          {"segment_id": 462, "progress": 1.0},
+          {"segment_id": 464, "progress": 1.0},
+          {"segment_id": 465, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "排骨要泡多久来着？",
+      "segment_ids": [462, 464],
+      "video_id": 12,
+      "context": {
+        "segment_id": 478,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 453, "progress": 1.0},
+          {"segment_id": 456, "progress": 1.0},
+          {"segment_id": 462, "progress": 1.0},
+          {"segment_id": 464, "progress": 1.0},
+          {"segment_id": 470, "progress": 1.0}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "梅山猪是第几根肋骨？",
+      "segment_ids": [458, 457],
+      "video_id": 12,
+      "context": {
+        "segment_id": 474,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 453, "progress": 1.0},
+          {"segment_id": 456, "progress": 1.0},
+          {"segment_id": 457, "progress": 1.0},
+          {"segment_id": 458, "progress": 1.0},
+          {"segment_id": 462, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      }
+    },
+    {
+      "query": "那个要收30分钟的是哪步？",
+      "segment_ids": [472, 481],
+      "video_id": 12,
+      "context": {
+        "segment_id": 467,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 453, "progress": 1.0},
+          {"segment_id": 454, "progress": 1.0},
+          {"segment_id": 462, "progress": 1.0},
+          {"segment_id": 464, "progress": 1.0}
+        ],
+        "access_method": "click"
+      }
+    }
+  ]
+}

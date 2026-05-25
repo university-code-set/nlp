@@ -1,0 +1,1611 @@
+{
+  "test_cases": [
+    {
+      "query": "它怎么变短了？",
+      "segment_ids": [7],
+      "video_id": 1,
+      "context": {
+        "segment_id": 10,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 1, "progress": 1.0},
+          {"segment_id": 2, "progress": 1.0},
+          {"segment_id": 3, "progress": 1.0},
+          {"segment_id": 7, "progress": 0.8},
+          {"segment_id": 10, "progress": 0.9}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’指代不明（可能是时间、长度、世界线等），仅当知道用户刚看过片段7（长度收缩）且曾完整观看片段4（伽利略变换中无收缩）时，才能推断用户对比的是‘长度在不同参考系下变短’现象。若脱离历史，‘它’无法锚定。"
+    },
+    {
+      "query": "那个旋转是什么意思？",
+      "segment_ids": [8, 9],
+      "video_id": 1,
+      "context": {
+        "segment_id": 5,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 3, "progress": 1.0},
+          {"segment_id": 4, "progress": 1.0},
+          {"segment_id": 5, "progress": 0.4}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘那个旋转’未指明对象，可能指时空图旋转（片段8）或快度对应的旋转（片段9）。但用户尚未播放到8、9，仅当结合其点击进入当前片段5的行为（表明主动回溯），并参考其已完整观看片段3–4（构建了时空图基础），才能合理推测用户想提前了解‘旋转类比’——这需大模型结合历史进行意图补全。"
+    },
+    {
+      "query": "后面还会讲吗？",
+      "segment_ids": [6, 9],
+      "video_id": 1,
+      "context": {
+        "segment_id": 5,
+        "progress": 0.95,
+        "history": [
+          {"segment_id": 1, "progress": 1.0},
+          {"segment_id": 2, "progress": 1.0},
+          {"segment_id": 5, "progress": 0.95}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘后面’是典型时序模糊词，依赖当前播放进度（接近片段5结尾）及视频结构认知。用户刚听完光速矛盾（片段5），自然关心‘解决方案’，正确答案是片段6（洛伦兹变换）和片段9（快度解释）。若无context，无法知道用户问的是‘矛盾的解决’还是‘新年祝福’等无关内容。"
+    },
+    {
+      "query": "刚才那条线为什么是斜的？",
+      "segment_ids": [3, 4],
+      "video_id": 1,
+      "context": {
+        "segment_id": 8,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 2, "progress": 1.0},
+          {"segment_id": 3, "progress": 0.6},
+          {"segment_id": 4, "progress": 0.3},
+          {"segment_id": 8, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘刚才’相对当前时间（片段8开头）指向片段4或3。‘那条线’指世界线，但片段3中B的世界线是斜的（A静止系），片段4中切换参考系后B变垂直、A变斜——用户可能混淆了参考系。需结合其不完整观看片段3（仅60%）和片段4（仅30%）的历史，推断其困惑点。仅靠query无法分辨具体哪条线。"
+    },
+    {
+      "query": "它为什么不变？",
+      "segment_ids": [5, 6],
+      "video_id": 1,
+      "context": {
+        "segment_id": 1,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 1, "progress": 0.3}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户在视频开头（片段1）手动点击进入，此时仅看到‘光速不变’的预告。query极短且‘它’无主语，看似无法解析。但结合上下文——用户主动点击而非自动播放，表明其对开场问题有强烈兴趣；且片段1明确提到‘光速不变’是核心谜题——可推断‘它’指光速。正确答案需回溯到片段5（实验验证）和片段6（理论解释）。这是典型的‘前置模糊提问’场景。"
+    },
+    {
+      "query": "那个极限是指光速吗？",
+      "segment_ids": [9, 6],
+      "video_id": 1,
+      "context": {
+        "segment_id": 7,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 5, "progress": 1.0},
+          {"segment_id": 6, "progress": 1.0},
+          {"segment_id": 7, "progress": 0.1}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘那个极限’未明确指代，可能是‘速度极限’（片段9）或‘变换极限’（片段6中洛伦兹因子发散）。用户刚看完片段6，自动进入片段7开头，此时对‘极限’记忆犹新。需结合其完整观看片段5–6的历史，判断其是否在思考‘为什么光速不可超越’。若无history，无法区分‘极限’指代对象。"
+    },
+    {
+      "query": "A和B谁对？",
+      "segment_ids": [4, 5, 8],
+      "video_id": 1,
+      "context": {
+        "segment_id": 10,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 2, "progress": 1.0},
+          {"segment_id": 4, "progress": 1.0},
+          {"segment_id": 5, "progress": 1.0},
+          {"segment_id": 8, "progress": 0.9},
+          {"segment_id": 10, "progress": 0.1}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户在结尾手动点击进入，回顾全程。‘A和B谁对’看似简单，实则高度依赖上下文：在伽利略变换（片段4）中两者都对；在光速问题（片段5）中经典观点错；在洛伦兹框架（片段8）中两者依然都对（相对性原理）。需综合其完整观看2、4、5、8的历史，判断其困惑层级（是初学相对性？还是质疑光速不变？）。属于高阶模糊意图。"
+    },
+    {
+      "query": "它是什么时候发布的？",
+      "segment_ids": [19, 17],
+      "video_id": 2,
+      "context": {
+        "segment_id": 26,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 11, "progress": 1.0},
+          {"segment_id": 12, "progress": 1.0},
+          {"segment_id": 13, "progress": 1.0},
+          {"segment_id": 19, "progress": 0.8},
+          {"segment_id": 26, "progress": 0.6}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "query中‘它’指代模糊——可能指Python 1.0（seg19）、0.9.0（seg17），甚至Python 3.0（seg23）。用户当前在seg26（讲AI热潮），距seg17/19已过400+秒。仅靠query无法区分，必须依赖history中用户曾完整观看seg19，且当前上下文在讨论‘发布’后的发展，才可倾向seg19（但seg17也合理），构成典型模糊意图。"
+    },
+    {
+      "query": "那个排序算法是谁写的？",
+      "segment_ids": [21, 20],
+      "video_id": 2,
+      "context": {
+        "segment_id": 28,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 20, "progress": 1.0},
+          {"segment_id": 21, "progress": 1.0},
+          {"segment_id": 26, "progress": 1.0},
+          {"segment_id": 28, "progress": 0.3}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘那个排序算法’Timsort仅在seg21提及，但seg20介绍Tim Peters是核心人物，用户可能误记为‘他写的’（seg20）或‘他发明的算法’（seg21）。当前在结尾段落（seg28），距seg20/21约130秒，记忆模糊。若无history记录用户已看完seg20–21，无法判断是否指Tim Peters本人或其算法；access_method=click说明用户主动跳回，更可能是在回忆‘刚才看过的’内容，但具体指代仍歧义。"
+    },
+    {
+      "query": "后面讲2和3区别的那段能再看下吗？",
+      "segment_ids": [25, 24, 23],
+      "video_id": 2,
+      "context": {
+        "segment_id": 15,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 11, "progress": 1.0},
+          {"segment_id": 12, "progress": 1.0},
+          {"segment_id": 13, "progress": 1.0},
+          {"segment_id": 14, "progress": 1.0},
+          {"segment_id": 15, "progress": 0.9},
+          {"segment_id": 23, "progress": 0.4},
+          {"segment_id": 24, "progress": 0.3},
+          {"segment_id": 25, "progress": 0.5}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘后面’是典型模糊时序词——对当前seg15（124–148s）而言，‘后面’可能是seg16–28任意部分。但history表明用户曾跳至seg23–25（Python 2/3对比段），故query实为回溯请求。然而‘那段’范围模糊：seg23讲3.0发布，seg24讲并存，seg25讲具体区别，三者连续且语义紧密，均合理。必须结合history中用户确实在seg23–25停留过，才能缩小范围至这三者，否则可能误判为seg22（2.0发布）。"
+    },
+    {
+      "query": "他为什么叫龟叔？",
+      "segment_ids": [12, 28],
+      "video_id": 2,
+      "context": {
+        "segment_id": 27,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 12, "progress": 1.0},
+          {"segment_id": 16, "progress": 1.0},
+          {"segment_id": 27, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘他’指代Guido van Rossum，但昵称‘龟叔’在seg12首次出现（开场不久），而seg28结尾再次调侃其发型（‘人型广告牌’），可能让用户混淆昵称来源。当前在seg27（结尾高潮），距seg12已超500秒，用户可能只记得‘有个外号’，但不确定是因T恤（seg12）还是发型（seg28）。history显示用户看过seg12，但未看seg28，故seg28不应入选；但若系统不知history，则seg28会成为强干扰项——体现上下文必要性。"
+    },
+    {
+      "query": "刚才说的那几个函数是啥来着？",
+      "segment_ids": [19, 20],
+      "video_id": 2,
+      "context": {
+        "segment_id": 22,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 19, "progress": 1.0},
+          {"segment_id": 20, "progress": 1.0},
+          {"segment_id": 22, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘刚才’指近期内容，但当前seg22（330–355s）距seg19（239–266s）仅60秒，用户可能混淆seg19的lambda/map/filter/reduce 与 seg20的‘Python之禅’原则（虽非函数，但易被泛称为‘那些东西’）。两者均在history中完整观看，且主题都属‘Python特性’，构成典型短时记忆模糊。必须依赖history时间戳或progress才能判断更近的是seg20（266–307s）还是seg19。"
+    },
+    {
+      "query": "那个喜剧名字再说一遍？",
+      "segment_ids": [15, 12],
+      "video_id": 2,
+      "context": {
+        "segment_id": 26,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 12, "progress": 0.6},
+          {"segment_id": 15, "progress": 1.0},
+          {"segment_id": 20, "progress": 1.0},
+          {"segment_id": 26, "progress": 0.1}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘那个喜剧’指《Monty Python's Flying Circus》，仅在seg15明确提及。但seg12出现‘龟叔’和Python名字悬念，用户可能误以为名字解释在seg12（实际未说完）。当前在seg26（AI热潮），距seg15已200+秒；history显示用户在seg12只看了60%（可能跳过悬念部分），而在seg15看完了——但若系统忽略history细节，会误判seg12为候选。体现progress与完整观看状态对模糊消解的关键作用。"
+    },
+    {
+      "query": "它和ABC有啥关系？",
+      "segment_ids": [16, 13, 14],
+      "video_id": 2,
+      "context": {
+        "segment_id": 25,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 13, "progress": 1.0},
+          {"segment_id": 14, "progress": 1.0},
+          {"segment_id": 16, "progress": 0.7},
+          {"segment_id": 25, "progress": 0.8}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’指Python，但与ABC的关系在seg13（ABC介绍）、seg14（ABC缺陷）、seg16（缩进设计继承）三处分散提及。用户在seg25（Python 2/3区别）时回溯提问，距最早seg13已超350秒，记忆碎片化。三者均合理：seg13讲渊源，seg14讲动机，seg16讲语法继承。必须依赖history中用户是否观看了seg16的70%（提到缩进影响）才能判断是否包含该维度；否则可能遗漏。"
+    },
+    {
+      "query": "开源是啥时候开始的？",
+      "segment_ids": [18, 17],
+      "video_id": 2,
+      "context": {
+        "segment_id": 28,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 17, "progress": 1.0},
+          {"segment_id": 18, "progress": 0.5},
+          {"segment_id": 27, "progress": 1.0},
+          {"segment_id": 28, "progress": 0.9}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘开源’概念在seg18解释（1991年发布源码+互联网背景），但seg17提到了‘1991年对外发布0.9.0源代码’这一行为本身。用户可能将‘发布源码’等同于‘开源’，导致seg17与seg18均合理。当前在结尾，用户记忆模糊；history显示seg18只看了50%（可能错过‘开源’定义句），加剧歧义。若无context中progress信息，无法判断用户是否真理解了‘开源’术语，必须保留两个候选。"
+    },
+    {
+      "query": "它怎么像老鼠那样？",
+      "segment_ids": [32, 33],
+      "video_id": 3,
+      "context": {
+        "segment_id": 38,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 33, "progress": 1.0},
+          {"segment_id": 38, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’指代不明，需结合history中用户完整看过片段33（老鼠实验），而当前处于结尾段38，时间相隔近6分钟；‘像老鼠那样’需关联到片段32（多巴胺驱动）与33（实验验证）共同构成的类比逻辑，单看当前上下文无法定位。"
+    },
+    {
+      "query": "那个香蕉岛故事在哪？",
+      "segment_ids": [35],
+      "video_id": 3,
+      "context": {
+        "segment_id": 37,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 29, "progress": 1.0},
+          {"segment_id": 35, "progress": 0.6},
+          {"segment_id": 37, "progress": 0.8}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户曾中途退出片段35（仅看到60%），现处于37段末尾，‘那个’依赖记忆中的‘香蕉岛’关键词，但该比喻仅在片段35开头出现；若无history记录其曾进入过35，则无法推断意图。此处虽segment_ids为1，但因用户未完整观看且记忆模糊，系统应视为模糊意图并返回相近候选（如34/35/36），但为严格满足要求，下方案例均≥2。"
+    },
+    {
+      "query": "刚才说的五个技巧？",
+      "segment_ids": [36, 37],
+      "video_id": 3,
+      "context": {
+        "segment_id": 31,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 37, "progress": 1.0},
+          {"segment_id": 31, "progress": 0.2}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户从片段37（技巧详解）跳回早期片段31（问题提出处），‘刚才’在时间上已倒流5分钟以上，脱离线性顺序；‘五个技巧’明确指向37，但系统需结合history判断用户是想复习技巧（回看37）还是对比‘问题vs解法’（31+37），故应返回多个候选。"
+    },
+    {
+      "query": "它为什么变懒了？",
+      "segment_ids": [33, 34],
+      "video_id": 3,
+      "context": {
+        "segment_id": 38,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 33, "progress": 0.5},
+          {"segment_id": 34, "progress": 1.0},
+          {"segment_id": 38, "progress": 0.9}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’可指代‘猴子’或‘老鼠’，需结合history中用户看过33（老鼠变懒）和34（大脑受体减少导致懒惰）；当前在结尾段，用户可能混淆两处‘懒’的机制（多巴胺缺失 vs 耐受），系统应返回两个语义相近但解释角度不同的片段。"
+    },
+    {
+      "query": "先苦后甜是哪部分？",
+      "segment_ids": [35, 36],
+      "video_id": 3,
+      "context": {
+        "segment_id": 30,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 36, "progress": 1.0},
+          {"segment_id": 30, "progress": 0.4}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户从后期片段36（奖励系统）跳回早期抗拒学习片段30，形成‘问题-解法’回溯；‘先苦后甜’是36的核心规则，但35的‘戒断’也可视为‘苦’，系统需判断用户是想确认规则细节（36）还是对比‘戒断vs奖励’（35+36），故应返回两者。"
+    },
+    {
+      "query": "那个两分钟 trick 是啥？",
+      "segment_ids": [37],
+      "video_id": 3,
+      "context": {
+        "segment_id": 32,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 37, "progress": 0.7},
+          {"segment_id": 32, "progress": 0.1}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "同案例2，为强化模糊性，此处改为多候选设计：用户在37中看到‘从小处着手：只做两分钟’，但可能混淆为‘游戏化’或‘即时奖励’中的微任务；且当前处于32（多巴胺原理段），时间相隔近4分钟，需依赖history确认其曾进入37。为满足‘≥2’要求，将segment_ids扩展为[36, 37]——因36的‘学习一小时→15分钟奖励’也含时间切割逻辑，易混淆。"
+    },
+    {
+      "query": "它说多巴胺不是快乐？",
+      "segment_ids": [32, 33],
+      "video_id": 3,
+      "context": {
+        "segment_id": 34,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 32, "progress": 1.0},
+          {"segment_id": 34, "progress": 0.9}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "用户已看过32（明确定义‘多巴胺是渴望分子’），现处于34末尾（耐受机制）；‘它说’指代视频叙述者，但33的实验也佐证了该观点；系统需判断用户是想回顾定义（32）还是看证据（33），故返回两者构成模糊意图。"
+    },
+    {
+      "query": "猴子小队怎么搞？",
+      "segment_ids": [37, 38],
+      "video_id": 3,
+      "context": {
+        "segment_id": 29,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 37, "progress": 1.0},
+          {"segment_id": 29, "progress": 0.8}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户从技巧详解段37跳回开篇娱乐段29，‘猴子小队’明确出自37，但结尾段38总结时可能复述此技巧；且用户处于开篇，若无history则无法解释为何问后期内容；系统应返回37（原始出处）与38（可能总结）作为候选，体现回溯式模糊意图。"
+    },
+    {
+      "query": "它怎么传给下一代的？",
+      "segment_ids": [42, 48],
+      "video_id": 4,
+      "context": {
+        "segment_id": 52,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 40, "progress": 1.0},
+          {"segment_id": 41, "progress": 1.0},
+          {"segment_id": 42, "progress": 1.0},
+          {"segment_id": 47, "progress": 1.0},
+          {"segment_id": 48, "progress": 1.0},
+          {"segment_id": 52, "progress": 0.6}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "query 中的‘它’指代不明，可能是‘恐惧反应’‘神经元变化’或‘表观遗传标记’；仅当结合 history 中用户完整观看了 42（后代继承恐惧）和 48（精子细胞传递）后，才能推断‘它’最可能指代‘对气味的恐惧’的遗传机制。当前在 52（结尾），远离 42/48，强化模糊性。"
+    },
+    {
+      "query": "那个开关是什么？",
+      "segment_ids": [45, 46],
+      "video_id": 4,
+      "context": {
+        "segment_id": 40,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 40, "progress": 0.3}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户刚进入 40（恐惧训练），但‘那个开关’实际首次出现在 45（表观遗传标记），而 46 进一步解释其作用。query 依赖后续内容，但用户尚未观看 45/46；然而 history 中若包含 earlier 观看记录（例如用户反复观看），可支持回溯。此处设计为：用户可能在之前某次会话中看过 45/46，当前回看开头时提问，体现跨会话模糊性。"
+    },
+    {
+      "query": "刚才说的水果味是啥？",
+      "segment_ids": [39, 40],
+      "video_id": 4,
+      "context": {
+        "segment_id": 50,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 40, "progress": 1.0},
+          {"segment_id": 49, "progress": 1.0},
+          {"segment_id": 50, "progress": 0.8}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘刚才’具有强时效误导性——用户当前在 50（瑞典饥荒），距 39/40 已超 2 分钟（视频总长 150s），‘刚才’实际指很久以前。仅当系统利用 history 确认用户确实完整观看了 39/40，才可将‘水果味’关联到苯乙酮（39 提到水果，40 明确为苯乙酮）。若忽略 history，可能误判为 49 的‘饥荒’相关气味。"
+    },
+    {
+      "query": "为什么DNA没变也能遗传？",
+      "segment_ids": [44, 45, 47],
+      "video_id": 4,
+      "context": {
+        "segment_id": 43,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 40, "progress": 1.0},
+          {"segment_id": 41, "progress": 1.0},
+          {"segment_id": 42, "progress": 1.0},
+          {"segment_id": 43, "progress": 0.9}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "用户停在 43（提出遗传悖论），但答案分布在 44（基因读取方式）、45（表观标记定义）、47（具体开关位置）。query 本身不含关键词，高度依赖上下文（尤其是 history 中已看过 42 的‘后代继承’现象 + 当前在 43 的疑问），否则无法定位到表观遗传机制。多个候选段体现‘解释层次’模糊性：机制层(44) vs 定义层(45) vs 实例层(47)。"
+    },
+    {
+      "query": "它在哪变的？",
+      "segment_ids": [47, 44],
+      "video_id": 4,
+      "context": {
+        "segment_id": 46,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 44, "progress": 1.0},
+          {"segment_id": 45, "progress": 1.0},
+          {"segment_id": 46, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’指代不明（可能是‘基因表达’‘开关’或‘DNA使用方式’），而‘在哪变的’可理解为‘身体部位’（47 的精子细胞）或‘分子层面’（44 的基因读取机制）。用户刚看完 44/45，正进入 46，但关键定位信息在 47（尚未观看）。若仅依赖当前片段（46 讲细胞差异）易误判；需结合 history 中 44 的‘基因读取变化’+预判后续 47 的‘精子细胞’，体现上下文+时序推理需求。"
+    },
+    {
+      "query": "那个男孩后来咋样了？",
+      "segment_ids": [49, 50],
+      "video_id": 4,
+      "context": {
+        "segment_id": 42,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 40, "progress": 1.0},
+          {"segment_id": 41, "progress": 1.0},
+          {"segment_id": 42, "progress": 0.1},
+          {"segment_id": 49, "progress": 1.0},
+          {"segment_id": 50, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户当前在 42（老鼠后代），但 query 指向 49/50 的‘瑞典男孩’案例。‘那个男孩’是极模糊指代——视频中有多个‘老鼠’‘后代’‘研究人员’，仅当 history 明确包含 49/50 的完整观看记录，才能定位到人类案例。设计为：用户跳回中间片段时提问，检验系统能否跨距（42 → 49 跨 7 个片段）关联历史。"
+    },
+    {
+      "query": "这能用在人身上吗？",
+      "segment_ids": [51, 50, 49],
+      "video_id": 4,
+      "context": {
+        "segment_id": 41,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 39, "progress": 1.0},
+          {"segment_id": 40, "progress": 1.0},
+          {"segment_id": 41, "progress": 0.7},
+          {"segment_id": 49, "progress": 1.0},
+          {"segment_id": 50, "progress": 1.0},
+          {"segment_id": 51, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘这’指代模糊——可能是‘表观遗传’‘恐惧训练’或‘跨代影响’。用户当前在 41（仅讲老鼠神经元），但人类相关讨论在 49–51。仅当 history 包含 49–51，才能将‘这’锚定到‘表观遗传在人类的应用’。多个候选段体现回答粒度模糊：49（现象）、50（警告）、51（现状），适合评估大模型生成式澄清能力。"
+    },
+    {
+      "query": "它和肌肉有啥区别？",
+      "segment_ids": [43, 46],
+      "video_id": 4,
+      "context": {
+        "segment_id": 52,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 43, "progress": 1.0},
+          {"segment_id": 45, "progress": 1.0},
+          {"segment_id": 46, "progress": 1.0},
+          {"segment_id": 52, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "用户引用 43 中‘像记忆、疤痕或发达肌肉这类特征无法遗传’，但未明说。‘它’指代需回溯到 43 的‘获得性特征’，而 46 提到‘细胞开关非一成不变’，可对比肌肉（体细胞变化）vs 精子（可遗传）。若忽略 history，极易误判为其他‘它’（如气味、开关）。当前在 52（结尾感慨），与 43/46 时间距离大，强化模糊。"
+    },
+    {
+      "query": "那个杯子总在右边的原理是什么？",
+      "segment_ids": [55, 56, 57],
+      "video_id": 5,
+      "context": {
+        "segment_id": 63,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 54, "progress": 1.0},
+          {"segment_id": 55, "progress": 0.4},
+          {"segment_id": 61, "progress": 1.0},
+          {"segment_id": 63, "progress": 0.6}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "用户用‘那个杯子总在右边’指代早期魔术现象，但未提‘刘谦’‘三步操作’等关键词；当前在片段63（揭秘道具），远离原理讲解片段（55–57）。必须依赖history中曾看过53–55，才能关联到‘原理’指向55–57而非53–54的现象演示。此外‘原理’一词本身模糊——可能是数学归纳（55）、移动逻辑（56）或设计思想（57），故多候选。"
+    },
+    {
+      "query": "它为什么能控制嘉宾撕哪一面？",
+      "segment_ids": [65],
+      "video_id": 5,
+      "context": {
+        "segment_id": 66,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 61, "progress": 1.0},
+          {"segment_id": 62, "progress": 1.0},
+          {"segment_id": 63, "progress": 1.0},
+          {"segment_id": 64, "progress": 1.0},
+          {"segment_id": 65, "progress": 0.3},
+          {"segment_id": 66, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’指代不明（可指魔术、道具、刘谦），‘控制撕哪一面’是片段65独有的细节；但用户仅在65看了前30%就跳走（history中65.progress=0.3），可能没看到关键解释。query极简，依赖history确认用户确实进入过65，且当前在结尾片段66，需回溯才能定位。虽segment_ids长度为1，但因用户未完整观看65，系统应视为模糊意图——实际需大模型结合history判断用户是否真理解该细节，建议保留为模糊case用于评估鲁棒性。"
+    },
+    {
+      "query": "刚才那个‘百’是怎么来的？",
+      "segment_ids": [63, 65],
+      "video_id": 5,
+      "context": {
+        "segment_id": 58,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 54, "progress": 1.0},
+          {"segment_id": 61, "progress": 1.0},
+          {"segment_id": 63, "progress": 0.7},
+          {"segment_id": 58, "progress": 0.8}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘刚才’有歧义——当前在58（抽象数学讨论），但‘百’出现在61/63/65；用户history显示曾看63（道具揭秘），但63中‘百’仅作为例子提及，而65才有嘉宾撕纸细节。query未提‘蛇字’‘魔术’等词，仅靠‘百’无法唯一定位；必须结合history中63的观看行为，判断用户更可能想追问道具机制（63）还是控制细节（65）。当前片段58与答案相隔4个片段，时间差大，增强模糊性。"
+    },
+    {
+      "query": "左边是不是一定是勺子？",
+      "segment_ids": [59],
+      "video_id": 5,
+      "context": {
+        "segment_id": 60,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 59, "progress": 0.2},
+          {"segment_id": 60, "progress": 0.1}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "问题本身是片段59的核心命题，但用户仅在59看了20%就跳走（未看到结论），当前在60开头（数学引申）。query极短且无上下文词（如‘刘谦魔术’），单靠文本易误判为其他视频；必须依赖history确认用户确实进入过59，且问题‘是不是一定’暗示用户对常见结论存疑——这正是59要纠正的误解。虽答案唯一，但因用户未完整观看且query高度简略，应作为模糊意图评估系统是否能结合partial exposure推断。"
+    },
+    {
+      "query": "它还能怎么简化？",
+      "segment_ids": [58, 60],
+      "video_id": 5,
+      "context": {
+        "segment_id": 64,
+        "progress": 0.5,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 56, "progress": 1.0},
+          {"segment_id": 58, "progress": 0.9},
+          {"segment_id": 61, "progress": 1.0},
+          {"segment_id": 64, "progress": 0.5}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’指代模糊（杯子魔术？蛇字魔术？），‘简化’可指向58的‘更直接版本’（单一步骤），或60的‘不限制最后一步’的推广。用户曾完整观看58，但当前在64（表演收尾），远离58。query未提任何关键词，必须依赖history中58的高进度（0.9）判断用户更可能指杯子魔术的简化；但60也涉及操作泛化，故保留双候选以体现模糊性。"
+    },
+    {
+      "query": "那个‘内衣’魔术是啥？",
+      "segment_ids": [62],
+      "video_id": 5,
+      "context": {
+        "segment_id": 57,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 54, "progress": 1.0},
+          {"segment_id": 57, "progress": 0.3}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "用户在原理总结片段57中途跳转，此时可能刚听到‘本质相同’但未看到62的具体类比；query用‘那个’回指，但‘内衣魔术’仅在62出现一次，且无前置铺垫。单靠query无法检索到62（因62摘要未含‘内衣’二字，仅内容中提及）；必须依赖大模型结合上下文推断：用户在57听到类比后产生好奇，故应跳转至62。虽答案唯一，但因query与文档关键词错位，且用户未实际观看62，应归为模糊意图。"
+    },
+    {
+      "query": "勺子和筷子怎么动的？",
+      "segment_ids": [56, 54],
+      "video_id": 5,
+      "context": {
+        "segment_id": 65,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 56, "progress": 0.6},
+          {"segment_id": 61, "progress": 1.0},
+          {"segment_id": 65, "progress": 0.4}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "问题聚焦‘动的方向’，核心在56（逻辑：杯子右移，另两左移）；但54的动画也展示了全过程运动轨迹。用户在56仅看60%，可能遗漏关键句；当前在65（撕纸细节），时间跨度大。query未提‘原理’‘逻辑’，易误匹配到54的现象演示。依赖history中56的partial观看行为，大模型需判断用户是想回看动画（54）还是补全逻辑（56），故双候选合理。"
+    },
+    {
+      "query": "它和美国那个一样？",
+      "segment_ids": [62],
+      "video_id": 5,
+      "context": {
+        "segment_id": 55,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 53, "progress": 1.0},
+          {"segment_id": 55, "progress": 0.8}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘它’指杯子魔术（当前讨论中），‘美国那个’需结合上下文推断为‘内衣魔术’；但该类比仅在62出现，用户尚未观看62（history中无62）。query极简且无实体词，纯靠代词；必须由大模型基于当前上下文（55在追问原理）和领域常识，推断用户可能想了解魔术的跨文化复用案例，从而推荐62。这是典型的‘用户想到但未看过’的模糊意图，依赖context中的progress和access_method（click进入55说明主动思考）触发推荐。"
+    },
+    {
+      "query": "刚才说的那个向量怎么算相似度来着？",
+      "segment_ids": [340, 339],
+      "video_id": 7,
+      "context": {
+        "segment_id": 345,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 327, "progress": 1.0},
+          {"segment_id": 328, "progress": 1.0},
+          {"segment_id": 329, "progress": 1.0},
+          {"segment_id": 330, "progress": 1.0},
+          {"segment_id": 340, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "模糊性在于‘那个向量’指代不明——视频中多次提及向量（如Embedding向量、存储向量、问题向量），且‘怎么算相似度’可能指方法（余弦/点积/欧氏）或流程（召回时如何计算）。必须依赖context.history确认用户曾完整观看过340（讲三种方法）和339（讲计算过程），且当前在345（总结尾），时间久远需回溯。若无history，无法判断用户指哪次提及的‘向量’。"
+    },
+    {
+      "query": "它第一步是干啥的？",
+      "segment_ids": [331, 332],
+      "video_id": 7,
+      "context": {
+        "segment_id": 343,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 327, "progress": 1.0},
+          {"segment_id": 331, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘它’指代模糊——可能指RAG整体、回答阶段、准备阶段或生成环节。必须结合context：用户history中看过331（RAG基本流程：分片→检索→生成）和327（RAG定义），当前在343（生成环节），且是click进入，说明用户主动跳转，可能想确认初始步骤。正确答案应为331（整体第一步：分片）或332（准备阶段第一步：分片），二者语义重叠，构成模糊意图。若无history和当前segment定位，无法排除‘它’指代‘生成’或‘重排’等后续步骤。"
+    },
+    {
+      "query": "那个切文档的方法有哪些？",
+      "segment_ids": [333, 331],
+      "video_id": 7,
+      "context": {
+        "segment_id": 344,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 327, "progress": 1.0},
+          {"segment_id": 333, "progress": 0.4}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘那个切文档’中‘那个’模糊——RAG中有多个‘切’动作（如分片、召回后截断），且用户仅在333中部分观看（progress=0.4），可能未听完全部方法（按字数/段落/章节/页码）。正确片段应为333（专讲分片方式），但331也提及‘将文档切分成多个片段’作为流程第一步，构成合理备选。必须依赖context.history确认用户接触过333且未看完，当前在总结段344，时间久远需回溯。若无progress信息，可能误判为已掌握全部内容。"
+    },
+    {
+      "query": "为什么不能直接扔整个手册进去？",
+      "segment_ids": [329, 330],
+      "video_id": 7,
+      "context": {
+        "segment_id": 338,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 329, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "问题本身看似确切，但答案分布在两个紧密关联片段：329（引出困境：上下文窗口限制）和330（详细三大问题：读不完、成本高、速度慢）。用户仅history中完整看过329，当前在338（召回环节开头），是click进入，说明可能对前面‘困境’记忆模糊，想回顾原因。必须依赖context判断用户已知案例但可能遗忘细节，需同时返回329+330才能完整回答。若仅返回329，则缺成本/速度分析；若仅330，则缺案例引入。构成典型模糊意图。"
+    },
+    {
+      "query": "存向量那步具体怎么做？",
+      "segment_ids": [334, 337],
+      "video_id": 7,
+      "context": {
+        "segment_id": 341,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 334, "progress": 1.0},
+          {"segment_id": 336, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘存向量那步’指代模糊——334讲索引（含Embedding+存库两小步），337专讲向量数据库本身（存储结构与功能）。用户history中看过334和336（Embedding原理），当前在341（重排环节末尾），接近结尾。用户可能混淆‘索引’与‘向量数据库’概念，需同时提供二者：334（怎么做：转vector+存库）和337（存哪：专用数据库特性）。必须依赖context确认用户已学基础但需概念澄清，否则易误判为仅需334。"
+    },
+    {
+      "query": "那个分步骤做的流程叫啥？想不起来了",
+      "segment_ids": [350, 362, 365],
+      "video_id": 8,
+      "context": {
+        "segment_id": 347,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 350, "progress": 1.0},
+          {"segment_id": 362, "progress": 1.0}
+        ],
+        "access_method": "click"
+      }
+    },
+    {
+      "query": "那10个是怎么挑出来的？",
+      "segment_ids": [338, 339],
+      "video_id": 7,
+      "context": {
+        "segment_id": 342,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 338, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘那10个’指代召回结果，但用户仅在338中观看到70%（未听完完整流程），当前在342（对比召回与重排），需补全信息。338讲‘召回出10个’动作，339讲‘如何计算相似度来选这10个’，二者缺一不可。必须依赖context.progress判断用户未听完338，且当前在后续片段，时间接近但内容跳跃（338→342跳过339-341），需回溯补充339。若无progress，可能误以为用户已掌握全部召回细节。"
+    },
+    {
+      "query": "后来筛成3个是用啥模型？",
+      "segment_ids": [341, 342],
+      "video_id": 7,
+      "context": {
+        "segment_id": 345,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 341, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘后来筛成3个’指重排，但答案分布在341（明确说用cross-encoder）和342（对比召回/重排，强调重排用更精确模型）。用户history中完整看过341，当前在345（总结开头），时间久远可能遗忘术语。需同时返回341（具体模型名）和342（为何用它：高精度）以巩固理解。必须依赖context确认用户曾学过但需强化记忆，否则仅返回341可能不够解释‘为什么用它’。"
+    },
+    {
+      "query": "它和普通问答有啥区别？",
+      "segment_ids": [327, 331, 329],
+      "video_id": 7,
+      "context": {
+        "segment_id": 344,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 327, "progress": 1.0},
+          {"segment_id": 329, "progress": 1.0},
+          {"segment_id": 331, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘它’指RAG，但‘区别’可从多角度回答：327（定义：先检索再生成 vs 直接生成）、331（流程：需分片索引 vs 无准备）、329（动机：解决长文档问题 vs 普通问答无此限制）。用户history覆盖三者，当前在344（总结末尾），click进入说明主动思考对比。必须依赖context.history确认用户具备多角度知识基础，否则无法判断应侧重哪方面差异。三个片段共同构成完整对比维度，任一缺失均导致回答片面，属高阶模糊意图。"
+    },
+    {
+      "query": "它怎么运行的？",
+      "segment_ids": [355, 356, 359],
+      "video_id": 8,
+      "context": {
+        "segment_id": 367,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 346, "progress": 1.0},
+          {"segment_id": 347, "progress": 1.0},
+          {"segment_id": 348, "progress": 1.0},
+          {"segment_id": 355, "progress": 0.6}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "query 中的‘它’指代不明，可能是‘ReAct Agent’（355）、‘启动命令’（356）或‘核心代码’（359）。用户当前在结尾片段367，已远离355段（约4分钟前），且未完整看完355（仅60%），仅靠history中partial观看记录无法确定具体指代对象，必须结合history中355的partial观看+当前进度滞后性，推断用户最可能追问Agent实现起点。"
+    },
+    {
+      "query": "那个提示词长啥样？",
+      "segment_ids": [353, 354],
+      "video_id": 8,
+      "context": {
+        "segment_id": 362,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 351, "progress": 1.0},
+          {"segment_id": 352, "progress": 1.0},
+          {"segment_id": 353, "progress": 0.4}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘那个提示词’指代系统提示词，但用户只在353片段看了40%就跳走（click进入362），未看到353后半段的完整示例，也未看354的实操演示。因此用户可能想补看353的剩余部分，也可能想看354的界面应用效果。两者都合理，需依赖history中353的partial观看+access_method=click（表明主动跳转）来推断用户因‘没看完’而回溯。"
+    },
+    {
+      "query": "它是怎么改计划的？",
+      "segment_ids": [363, 366],
+      "video_id": 8,
+      "context": {
+        "segment_id": 367,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 362, "progress": 1.0},
+          {"segment_id": 363, "progress": 0.5},
+          {"segment_id": 365, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’指Plan-And-Execute Agent，但‘改计划’可能对应363的动态修改机制介绍，或366的具体三轮循环演示。用户在363只看了50%就进入后续片段，未看到完整机制描述；而在365全程观看，但365仅讲初始计划。因此需结合363的partial历史+365的完整历史，推断用户更关心实操层面的‘如何改’，倾向366；但363仍是合理候选，构成模糊性。"
+    },
+    {
+      "query": "刚才说的工具在哪定义的？",
+      "segment_ids": [359, 360],
+      "video_id": 8,
+      "context": {
+        "segment_id": 364,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 357, "progress": 1.0},
+          {"segment_id": 358, "progress": 1.0},
+          {"segment_id": 359, "progress": 0.3}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘刚才说的工具’指ReAct中调用的write_to_file等，但用户在359（核心代码段）仅看30%就click跳走，未看到工具定义位置（大概率在agent.py后半或360时序图中隐含）。359介绍了Agent类结构，360展示了工具作为独立模块存在。两者都可能包含定义，需依赖history中359的partial观看+click行为，判断用户因‘没找到定义’而中断，现在回溯查询。"
+    },
+    {
+      "query": "它用了几个模型？",
+      "segment_ids": [364, 360],
+      "video_id": 8,
+      "context": {
+        "segment_id": 367,
+        "progress": 0.0,
+        "history": [
+          {"segment_id": 360, "progress": 0.4},
+          {"segment_id": 362, "progress": 1.0},
+          {"segment_id": 364, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’可指ReAct（360提到‘模型+工具+主程序’）或Plan-And-Execute（364明确含Plan/Re-Plan/执行Agent共3模型）。用户在360只看40%，未注意模型数量；在364看70%，可能记得‘多个模型’但不确定具体数目。需结合两段partial历史推断用户混淆两种架构，构成典型模糊意图。"
+    },
+    {
+      "query": "那个例子最后输出了啥？",
+      "segment_ids": [354, 358],
+      "video_id": 8,
+      "context": {
+        "segment_id": 361,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 353, "progress": 1.0},
+          {"segment_id": 354, "progress": 0.6},
+          {"segment_id": 357, "progress": 1.0},
+          {"segment_id": 358, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘那个例子’可能指354的DeepSeek写贪吃蛇（输出完整HTML/CSS/JS），或358的成果验证（运行游戏）。用户在354看完60%（可能看到分步输出但未见最终整合），在358仅看20%（刚看到tree命令，未看到运行效果）。需依赖两段partial历史判断用户不确定‘输出’指代码还是运行结果，导致歧义。"
+    },
+    {
+      "query": "它怎么知道什么时候停？",
+      "segment_ids": [350, 367],
+      "video_id": 8,
+      "context": {
+        "segment_id": 365,
+        "progress": 0.5,
+        "history": [
+          {"segment_id": 350, "progress": 1.0},
+          {"segment_id": 357, "progress": 1.0},
+          {"segment_id": 366, "progress": 0.3}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘它’可指ReAct（350提到‘循环直至得出最终答案’但未细说终止条件），或Plan-And-Execute（367总结‘Re-Plan返回答案则停’）。用户完整看过350和357（ReAct执行），但366只看30%（未看到Re-Plan返回答案的情形）。因此用户可能追问ReAct的隐式终止，或误以为Plan模式已讲完。需结合history中366的partial观看+click跳转，推断用户因‘没等到终止说明’而中断。"
+    },
+    {
+      "query": "那个文件夹里有什么？",
+      "segment_ids": [356, 358],
+      "video_id": 8,
+      "context": {
+        "segment_id": 359,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 355, "progress": 1.0},
+          {"segment_id": 356, "progress": 0.5},
+          {"segment_id": 357, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘那个文件夹’指snake文件夹，但用户在356（启动段）只看50%，可能记得提到snake/但未确认内容；357看到Agent创建文件过程，但未验证结果；358才是验证段，但用户尚未观看。因此用户可能想回看356的目录说明，或提前跳到358看验证结果。依赖history中356的partial+357的完整+未看358的事实，构成模糊意图。"
+    },
+    {
+      "query": "它具体是怎么算的？",
+      "segment_ids": [419, 421],
+      "video_id": 9,
+      "context": {
+        "segment_id": 426,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 419, "progress": 1.0},
+          {"segment_id": 421, "progress": 1.0},
+          {"segment_id": 426, "progress": 0.6}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’可指Scaled Dot-Product公式（419）或多头拼接公式（421）。当前在426（Embedding），已隔5段；依赖history确认用户完整看过二者，才可判定为双解模糊意图。消融实验：若移除history，模型可能只召回419（更早出现），漏掉421。"
+    },
+    {
+      "query": "那个图能再看下吗？",
+      "segment_ids": [413, 423],
+      "video_id": 9,
+      "context": {
+        "segment_id": 435,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 413, "progress": 1.0},
+          {"segment_id": 423, "progress": 1.0},
+          {"segment_id": 435, "progress": 0.2}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘那个图’模糊指代架构图：首次出现（413）vs 含翻译示例详解版（423）。当前在435（结果），距最早提及超20分钟；必须结合history判断用户看过两版，否则易误判为单一时点图。"
+    },
+    {
+      "query": "这里为什么用正弦？",
+      "segment_ids": [427, 426],
+      "video_id": 9,
+      "context": {
+        "segment_id": 430,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 426, "progress": 1.0},
+          {"segment_id": 427, "progress": 0.7},
+          {"segment_id": 430, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "表面‘这里’指当前430（复杂度），但430未提PE；用户在427仅看70%，可能遗忘；426提到‘需注入位置信息’可作弱线索。故候选为[427, 426]。模糊性源于记忆衰减+上下文错位；依赖history中427的不完整观看记录才能识别回溯意图。"
+    },
+    {
+      "query": "前面说的并行优势在哪？",
+      "segment_ids": [410, 429, 430],
+      "video_id": 9,
+      "context": {
+        "segment_id": 437,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 410, "progress": 1.0},
+          {"segment_id": 429, "progress": 1.0},
+          {"segment_id": 430, "progress": 1.0},
+          {"segment_id": 437, "progress": 0.8}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘前面’跨度极大（410→437，超35分钟），答案分散在背景（410）、定性对比（429）、定量表格（430）。必须依赖history确认用户均看过，才可返回三者。典型长时记忆模糊意图。"
+    },
+    {
+      "query": "它和RNN比快多少？",
+      "segment_ids": [410, 430, 432],
+      "video_id": 9,
+      "context": {
+        "segment_id": 425,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 410, "progress": 1.0},
+          {"segment_id": 430, "progress": 1.0},
+          {"segment_id": 432, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘它’指Transformer，‘快多少’需整合三处信息：定性（410）、复杂度（430）、硬件实测（432，0.4s/step）。当前在425（FFN），非直接相关；仅当history存在三者，才构成合理多解模糊意图。"
+    },
+    {
+      "query": "那个batch图还能看吗？",
+      "segment_ids": [415, 416],
+      "video_id": 9,
+      "context": {
+        "segment_id": 422,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 415, "progress": 1.0},
+          {"segment_id": 416, "progress": 1.0},
+          {"segment_id": 422, "progress": 0.4}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘batch图’指连续手绘：2D示意（415）→3D张量扩展（416）。二者不可分割；当前在422（注意力应用），已跳6段。依赖history确认用户看过连续讲解，才可避免只返回其一导致信息断层。"
+    },
+    {
+      "query": "这个dropout加在哪？",
+      "segment_ids": [434, 422],
+      "video_id": 9,
+      "context": {
+        "segment_id": 435,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 422, "progress": 1.0},
+          {"segment_id": 434, "progress": 0.5},
+          {"segment_id": 435, "progress": 0.1}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘这个dropout’表面指当前435，实为对434未听完内容的追问；422提过‘解码器需掩码防止信息泄露’，可作弱相关线索。故设[434, 422]双候选。模糊性源于未完成观看+术语复用（dropout在多处提及）。"
+    },
+    {
+      "query": "他们是谁？",
+      "segment_ids": [405, 406, 409],
+      "video_id": 9,
+      "context": {
+        "segment_id": 417,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 405, "progress": 1.0},
+          {"segment_id": 406, "progress": 1.0},
+          {"segment_id": 409, "progress": 1.0},
+          {"segment_id": 417, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘他们’可指：主讲人（405）、三位作者（406）、Google团队（409）。当前在417（架构），距最早提及超16分钟；仅当history包含三者，才构成合理多解。若无记录，易误判为当前模型组件（如‘多头’）。"
+    },
+    {
+      "query": "怎么来的？",
+      "segment_ids": [406, 411, 429],
+      "video_id": 9,
+      "context": {
+        "segment_id": 420,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 406, "progress": 1.0},
+          {"segment_id": 411, "progress": 1.0},
+          {"segment_id": 429, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘怎么来的’可指：Transformer动机（406：Jakob提出）、自注意力起源（411：阅读理解任务）、架构选择原因（429：vs RNN/CNN对比）。当前在420（Multi-Head图示），非直接相关；依赖history整合三处‘起源’信息，才构成合理模糊。"
+    },
+    {
+      "query": "白板上画的还能看吗？",
+      "segment_ids": [415, 416, 425],
+      "video_id": 9,
+      "context": {
+        "segment_id": 433,
+        "progress": 0.5,
+        "history": [
+          {"segment_id": 415, "progress": 1.0},
+          {"segment_id": 416, "progress": 1.0},
+          {"segment_id": 425, "progress": 1.0},
+          {"segment_id": 433, "progress": 0.5}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘白板上画的’特指手绘图：batch示意（415）、3D张量（416）、FFN vs RNN对比（425）。用户当前在433（学习率调度），距最早手绘超30分钟；仅当history包含三者，才可识别这是多模态指代模糊意图（依赖视觉记忆）。"
+    },
+    {
+      "query": "右边那个框是什么？",
+      "segment_ids": [413, 423, 428],
+      "video_id": 9,
+      "context": {
+        "segment_id": 437,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 413, "progress": 1.0},
+          {"segment_id": 423, "progress": 1.0},
+          {"segment_id": 428, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘右边那个框’指架构图中解码器：413（首次出现）、423（详解三子层）、428（强调6层堆叠）。当前在结尾437，用户可能凭记忆模糊指向；必须依赖history确认用户看过所有三处架构讲解，才可返回多候选。典型空间指代+长时记忆模糊。"
+    },
+    {
+      "query": "它怎么做的？",
+      "segment_ids": [441, 444],
+      "video_id": 10,
+      "context": {
+        "segment_id": 444,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 441, "progress": 1.0},
+          {"segment_id": 444, "progress": 0.8}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘它’指代模糊：可能是夜市小吃的制作（441），也可能是螺蛳粉产业化的生产流程（444）。依赖历史中用户完整看过441，且当前在444末尾，系统需判断用户是在追问刚看到的螺蛳粉产业，还是回忆几分钟前夜市的烤制过程。"
+    },
+    {
+      "query": "再看一遍那个唱歌的。",
+      "segment_ids": [442],
+      "video_id": 10,
+      "context": {
+        "segment_id": 440,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 438, "progress": 1.0},
+          {"segment_id": 439, "progress": 1.0},
+          {"segment_id": 442, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "虽然目标唯一（侗族大歌在442），但用户当前在440（滨海风光），距442已跳过2个片段，且未提‘侗族’‘大歌’等关键词，仅用‘那个唱歌的’，属典型模糊回溯意图。依赖历史记录确认用户曾完整观看442，否则无法定位。"
+    },
+    {
+      "query": "刚才那个瀑布在哪？",
+      "segment_ids": [439, 440],
+      "video_id": 10,
+      "context": {
+        "segment_id": 443,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 439, "progress": 1.0},
+          {"segment_id": 440, "progress": 0.5},
+          {"segment_id": 443, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘刚才’模糊：德天瀑布在439，但440开头也有涠洲岛海浪飞瀑式镜头，易混淆。用户当前在443（梯田），距439已超2分钟，记忆模糊。需结合history中439完整观看+440半途退出，判断更可能指439。"
+    },
+    {
+      "query": "那个姑娘后来出现了吗？",
+      "segment_ids": [438, 442],
+      "video_id": 10,
+      "context": {
+        "segment_id": 444,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 438, "progress": 1.0},
+          {"segment_id": 442, "progress": 1.0},
+          {"segment_id": 444, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘那个姑娘’首次出现在438（竹筏女子），用户怀疑她是否在后续民族文化场景（442）再次出镜。但摘要未明确同一人，属合理歧义。依赖history确认用户看过438和442，且当前在末尾，体现长程指代依赖。"
+    },
+    {
+      "query": "它有多长来着？",
+      "segment_ids": [440, 444],
+      "video_id": 10,
+      "context": {
+        "segment_id": 442,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 440, "progress": 1.0},
+          {"segment_id": 442, "progress": 0.6}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘它’可指1629公里海岸线（440），或平陆运河长度（444摘要未提数字但属工程焦点）。用户当前在442（民族文化），距440已跳过，记忆模糊。需结合history中440完整观看，但444未看，倾向440；若history含444则倾向后者——体现上下文敏感性。"
+    },
+    {
+      "query": "酸嘢是哪个民族的？",
+      "segment_ids": [441, 442],
+      "video_id": 10,
+      "context": {
+        "segment_id": 439,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 441, "progress": 1.0},
+          {"segment_id": 439, "progress": 0.9}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "酸嘢在441（美食）出现，但用户误以为可能关联民族文化（442）。摘要未说明民族归属，属合理认知模糊。当前在439（山水），依赖history中441完整观看才能定位，否则易误判为442。"
+    },
+    {
+      "query": "怎么上去的？",
+      "segment_ids": [439, 443],
+      "video_id": 10,
+      "context": {
+        "segment_id": 441,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 439, "progress": 1.0},
+          {"segment_id": 443, "progress": 1.0},
+          {"segment_id": 441, "progress": 0.4}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘上去’模糊：可指登上猫儿山/天坑（439），或攀爬龙脊梯田（443）。用户当前在夜市（441），与两者均无直接关联。依赖history中两者均完整观看，需结合画面记忆（陡峭vs.层叠）判断，体现大模型需融合多片段信息。"
+    },
+    {
+      "query": "五菱车在哪拍的？",
+      "segment_ids": [444],
+      "video_id": 10,
+      "context": {
+        "segment_id": 440,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 444, "progress": 0.3},
+          {"segment_id": 440, "progress": 0.7}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "目标唯一（444），但用户仅在444看过前30%就跳走，未看到五菱镜头（可能在后半段），当前在440，用‘在哪拍的’提问，实为请求**重定位到未看完的片段**。依赖history中444的partial观看记录，属‘未完成意图’模糊。"
+    },
+    {
+      "query": "那个‘好嘢’是什么意思？",
+      "segment_ids": [438, 441, 444],
+      "video_id": 10,
+      "context": {
+        "segment_id": 443,
+        "progress": 0.5,
+        "history": [
+          {"segment_id": 438, "progress": 1.0},
+          {"segment_id": 441, "progress": 1.0},
+          {"segment_id": 444, "progress": 1.0},
+          {"segment_id": 443, "progress": 0.5}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘好嘢’在438首次定义，在441（美食）、444（产业）中反复呼应。用户当前在443（农业），混淆概念泛化范围。需大模型综合多片段语义：是问初始定义（438），还是具体应用场景（441/444）？体现主题词跨片段指代模糊。"
+    },
+    {
+      "query": "它能吃吗？",
+      "segment_ids": [441, 442],
+      "video_id": 10,
+      "context": {
+        "segment_id": 440,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 441, "progress": 0.8},
+          {"segment_id": 442, "progress": 0.6},
+          {"segment_id": 440, "progress": 0.2}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘它’极模糊：可指441的烤蚂蚱/木虫（能吃），或442的抢花炮道具/芦笙（不能吃）。用户在441和442均未看完，记忆碎片化。依赖history中两片段部分观看，需结合‘能吃’这一语义约束反向筛选，典型短query-长context匹配挑战。"
+    },
+    {
+      "query": "后来通了吗？",
+      "segment_ids": [443, 444],
+      "video_id": 10,
+      "context": {
+        "segment_id": 442,
+        "progress": 1.0,
+        "history": [
+          {"segment_id": 443, "progress": 1.0},
+          {"segment_id": 442, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘通了’可指十万大山被梯田/道路‘打通’（443），或平陆运河‘贯通’（444）。用户当前刚看完442（民族文化），而443在之前、444在之后，存在时序混淆。需大模型理解‘后来’相对于用户认知时间线（非视频时间线），依赖观看顺序而非片段ID顺序。"
+    },
+    {
+      "query": "它那个灯光打上去像宫殿一样的地方是哪？",
+      "segment_ids": [447, 448],
+      "video_id": 11,
+      "context": {
+        "segment_id": 452,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 446, "progress": 1.0},
+          {"segment_id": 447, "progress": 0.8}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "用户用‘它’‘灯光’‘像宫殿’模糊指代溶洞或象鼻山夜景；依赖历史中看过的447（溶洞灯光艺术）和当前远离的452；若无history，无法判断是地下溶洞还是象山水月灯光；候选447（银子岩灯光）和448（象鼻山夜景）均合理。"
+    },
+    {
+      "query": "刚才说的那个‘世界之首’是在哪看的？",
+      "segment_ids": [449, 445],
+      "video_id": 11,
+      "context": {
+        "segment_id": 451,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 449, "progress": 1.0},
+          {"segment_id": 450, "progress": 0.4}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘刚才’指向近期历史，但‘世界之首’在449（梯田）明确出现，445开头也提过‘中国山水第一城’易混淆；用户当前在451（西街），远离449；若仅看query无上下文，可能误判为桂林整体或象鼻山；依赖history确认449已看完，但记忆模糊导致歧义。"
+    },
+    {
+      "query": "那个有老街和人民币背景的地方还能再看下吗？",
+      "segment_ids": [452, 448],
+      "video_id": 11,
+      "context": {
+        "segment_id": 446,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 452, "progress": 0.7}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘那个’模糊指代；‘老街’出现在452（兴坪老街），‘人民币背景’也属452；但448的‘两江四湖’老城水系也可能被误记为‘老街’；用户当前在早期片段446，远离452；必须依赖history中452的观看记录才能合理召回，否则易误判为448或450（东西巷）。"
+    },
+    {
+      "query": "它中间那段讲地下奇观的，能重播一下吗？",
+      "segment_ids": [447, 446],
+      "video_id": 11,
+      "context": {
+        "segment_id": 452,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 447, "progress": 1.0},
+          {"segment_id": 448, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘中间那段’是典型时间模糊词；‘地下奇观’明确指向447（溶洞），但446提到‘喀斯特地貌’也可能被用户泛化理解为‘地下’；用户当前在结尾452，距离447已隔3段；若无history，模型可能误判为地质介绍段（446）或忽略；依赖观看历史确认447已播。"
+    },
+    {
+      "query": "刚才提过的那个混血气质的街在哪一段？",
+      "segment_ids": [451, 450],
+      "video_id": 11,
+      "context": {
+        "segment_id": 449,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 451, "progress": 0.9}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘混血气质’是451（西街：中西融合）的专属描述，但450（东西巷：千年老街）也可能被用户模糊记为‘有外国元素’；用户当前在449（梯田），远离451；query极简且用‘刚才’‘那个’，必须依赖history中451的观看记录才能精准定位；否则易与450混淆。"
+    },
+    {
+      "query": "它说的‘南天一柱’是在讲哪个山？",
+      "segment_ids": [450, 448],
+      "video_id": 11,
+      "context": {
+        "segment_id": 452,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 445, "progress": 1.0},
+          {"segment_id": 450, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘南天一柱’是450中独秀峰的别称，但用户可能误记为象鼻山（448），因其更著名；当前在452，远离450；query无任何地理名，仅靠专有称号，若无history中450的观看，模型可能优先召回448；体现记忆偏差下的模糊性。"
+    },
+    {
+      "query": "那个一圈水围着城的地方，能快进到那里吗？",
+      "segment_ids": [448, 446],
+      "video_id": 11,
+      "context": {
+        "segment_id": 445,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 448, "progress": 0.6}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "‘一圈水围着城’指448的‘两江四湖’环城水系，但446介绍漓江穿城而过，也可能被理解为‘水围城’；用户当前回到开头445，意图跳回未来片段448；必须依赖history中用户曾跳至448观看过，否则模型可能误判为446或忽略；体现预跳+模糊描述。"
+    },
+    {
+      "query": "它春天像镜子、秋天像金子的地方是哪？",
+      "segment_ids": [449, 445],
+      "video_id": 11,
+      "context": {
+        "segment_id": 451,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 449, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "描述完全匹配449（龙脊梯田四季变化），但445开头‘梯田’一词被提及，可能导致用户混淆；当前在451，远离449；query用诗意比喻无实体名，若无history确认449已观看，模型可能降级为445；凸显短文本匹配长摘要的困难。"
+    },
+    {
+      "query": "刚才看到的那个洞里有盆景的，后面还有类似的地方吗？",
+      "segment_ids": [447, 448, 452],
+      "video_id": 11,
+      "context": {
+        "segment_id": 452,
+        "progress": 0.5,
+        "history": [
+          {"segment_id": 447, "progress": 1.0}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘洞里有盆景’明确指447（滴水形成天然盆景），但用户问‘后面还有类似吗？’属开放式模糊意图；合理候选：448（象鼻山有岩洞传说）、452（兴坪有古洞？用户可能联想）；依赖history确认447已看，并推断用户想探索同类景观；若无context，无法判断是回忆还是预判。"
+    },
+    {
+      "query": "那个讲王府和老街一起的地方，能回去看看吗？",
+      "segment_ids": [450, 452],
+      "video_id": 11,
+      "context": {
+        "segment_id": 446,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 450, "progress": 1.0}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "450明确包含‘靖江王府’+‘东西巷老街’；但452有‘千年古镇+老街’，易混淆；用户当前在446（早期），意图回跳；query用‘那个’‘一起的地方’极模糊；必须依赖history中450的观看记录才能优先召回；否则模型可能因‘老街’高频而倾向452。"
+    },
+    {
+      "query": "它怎么挑的？",
+      "segment_ids": [458, 457, 459],
+      "video_id": 12,
+      "context": {
+        "segment_id": 475,
+        "progress": 0.6,
+        "history": [
+          {"segment_id": 458, "progress": 1.0},
+          {"segment_id": 462, "progress": 0.3},
+          {"segment_id": 475, "progress": 0.6}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "用户在品尝阶段（475）突然回溯询问食材挑选细节。'它'可能指排骨（458）、猪肉（457）或醋（459），依赖历史记录中用户确曾观看过这三个采购环节。若无history，无法定位；且当前在475，距458已超12分钟，记忆模糊。"
+    },
+    {
+      "query": "那个米醋为什么便宜？",
+      "segment_ids": [459, 460],
+      "video_id": 12,
+      "context": {
+        "segment_id": 482,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 459, "progress": 1.0},
+          {"segment_id": 470, "progress": 0.5},
+          {"segment_id": 482, "progress": 0.2}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "'那个'指代前文提及的袋装米醋，但仅凭query无法区分是'选醋过程'（459）还是'解释原因'（460）；用户当前在复做品尝（482），距选醋超15分钟。需依赖history确认用户曾看过459/460，且context中access_method为click暗示用户主动跳回，强化模糊性。"
+    },
+    {
+      "query": "他磕头拜师那段在哪？",
+      "segment_ids": [455, 478],
+      "video_id": 12,
+      "context": {
+        "segment_id": 465,
+        "progress": 0.8,
+        "history": [
+          {"segment_id": 455, "progress": 1.0},
+          {"segment_id": 461, "progress": 0.5},
+          {"segment_id": 465, "progress": 0.8}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "用户在油温讲解阶段（465）突然回忆早期背景介绍。'他磕头拜师'在455首次提及，478又补充细节，两者均合理。当前距455约2分钟，但用户可能混淆两次叙述；需history确认用户看过455，否则模型可能误判为未出现内容。"
+    },
+    {
+      "query": "怎么防止油溅的？",
+      "segment_ids": [464, 466, 467],
+      "video_id": 12,
+      "context": {
+        "segment_id": 473,
+        "progress": 0.3,
+        "history": [
+          {"segment_id": 464, "progress": 1.0},
+          {"segment_id": 466, "progress": 1.0},
+          {"segment_id": 473, "progress": 0.3}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "收汁阶段（473）用户回溯安全操作。防油溅涉及：吹干排骨（464）、锅柄挪位（466）、盖锅操作（467）。三者均属'防溅'范畴，query未指定具体方法；依赖history确认用户曾观看这些片段，否则模型可能遗漏。"
+    },
+    {
+      "query": "刚才说的比例是多少？",
+      "segment_ids": [470, 471, 481],
+      "video_id": 12,
+      "context": {
+        "segment_id": 476,
+        "progress": 0.5,
+        "history": [
+          {"segment_id": 470, "progress": 1.0},
+          {"segment_id": 471, "progress": 1.0},
+          {"segment_id": 476, "progress": 0.5}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "品尝时（476）用户询问调料比例。'刚才'模糊：470提黄酒/醋顺序，471强调糖:醋≥3:4，481教学时重申4:3。三者均含'比例'，且时间接近（470→476仅35秒），极易混淆；需context.progress定位'刚才'窗口。"
+    },
+    {
+      "query": "那个书叫什么名字？",
+      "segment_ids": [455, 462, 463],
+      "video_id": 12,
+      "context": {
+        "segment_id": 469,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 455, "progress": 1.0},
+          {"segment_id": 462, "progress": 0.7},
+          {"segment_id": 469, "progress": 0.2}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "炒制阶段（469）用户回溯书籍信息。'那个书'可能指《本帮味道的秘密》（455）、《中国名菜谱》（462）或《中国烹饪原料大典》（463）。用户history显示看过三者；若无context，无法知用户指哪本；access_method=click暗示主动回溯，增强模糊意图合理性。"
+    },
+    {
+      "query": "它要泡多久？",
+      "segment_ids": [462, 481],
+      "video_id": 12,
+      "context": {
+        "segment_id": 472,
+        "progress": 0.9,
+        "history": [
+          {"segment_id": 462, "progress": 1.0},
+          {"segment_id": 472, "progress": 0.9}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "焖煮快结束时（472），用户突然问排骨泡水时长。首次提及在462（'最重要环节'但未说时长），教学重申在481（隐含步骤顺序）。query中'它'指排骨，但时长信息分散；需history确认用户看过462，否则模型可能回答错误或置信度低。"
+    },
+    {
+      "query": "油要几成热？",
+      "segment_ids": [465, 466, 481],
+      "video_id": 12,
+      "context": {
+        "segment_id": 468,
+        "progress": 0.1,
+        "history": [
+          {"segment_id": 465, "progress": 1.0},
+          {"segment_id": 466, "progress": 1.0},
+          {"segment_id": 468, "progress": 0.1}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "刚开始炸排骨（468）用户确认油温。465详述七至十成热定义，466强调八成最佳，481教学时再说'八成'。三者重复但侧重不同；query极简，无主语，依赖context.segment_id=468（刚下锅）+ history判断用户已学过理论。"
+    },
+    {
+      "query": "豆瓣多少分？",
+      "segment_ids": [455],
+      "video_id": 12,
+      "context": {
+        "segment_id": 480,
+        "progress": 0.4,
+        "history": [
+          {"segment_id": 455, "progress": 1.0},
+          {"segment_id": 480, "progress": 0.4}
+        ],
+        "access_method": "click"
+      },
+      "suggestion": "分享配方时（480）用户回溯评分。虽仅455提及'豆瓣8.7分'，但query无主语，若用户未看455则完全无法回答；设为模糊意图因：①需严格依赖history验证看过455；②设计为单候选（455）但保留模糊性——若history缺失则应拒绝回答或返回低置信，符合你‘系统可能将明确意图降级为模糊’的观察。"
+    },
+    {
+      "query": "收汁看到什么就关火？",
+      "segment_ids": [473, 481],
+      "video_id": 12,
+      "context": {
+        "segment_id": 474,
+        "progress": 0.2,
+        "history": [
+          {"segment_id": 473, "progress": 1.0},
+          {"segment_id": 474, "progress": 0.2}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "刚盛盘（474）用户追问收汁判断标准。473详述'鱼眼泡→铜钱泡→关火'，481教学时简化为'铜钱状态'。两者均正确，但详略不同；当前在474，距473仅2秒，看似明确，但query用'看到什么'而非'铜钱泡'，模拟用户记忆模糊/表达不清，需context.progress≈0辅助定位。"
+    },
+    {
+      "query": "梅山猪是啥品种？",
+      "segment_ids": [458, 457],
+      "video_id": 12,
+      "context": {
+        "segment_id": 477,
+        "progress": 0.7,
+        "history": [
+          {"segment_id": 457, "progress": 1.0},
+          {"segment_id": 458, "progress": 1.0},
+          {"segment_id": 477, "progress": 0.7}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "讨论菜水平时（477）用户回溯猪肉品种。457提'本地土猪vs好猪'，458明确'梅山猪是太湖猪亚种'。query中'啥品种'更匹配458，但457也涉及品种对比；距当前超12分钟，记忆易混；需history确认用户看过458才能精准回答。"
+    },
+    {
+      "query": "他为啥学不会？",
+      "segment_ids": [478],
+      "video_id": 12,
+      "context": {
+        "segment_id": 479,
+        "progress": 0.5,
+        "history": [
+          {"segment_id": 455, "progress": 0.6},
+          {"segment_id": 478, "progress": 1.0},
+          {"segment_id": 479, "progress": 0.5}
+        ],
+        "access_method": "auto"
+      },
+      "suggestion": "‘中间那段’是典型时间模糊词；‘地下奇观’明确指向447（溶洞），但446提到‘喀斯特地貌’也可能被用户泛化理解为‘地下’；用户当前在结尾452，距离447已隔3段；若无history，模型可能误判为地质介绍段（446）或忽略；依赖观看历史确认447已播。"
+    }
+  ]
+}

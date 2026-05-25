@@ -1,0 +1,140 @@
+# ====================
+# IDE & Editor
+# ====================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ====================
+# Python
+# ====================
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# ====================
+# Pretrained Models
+# ====================
+pretrained-models/
+*.pth
+*.bin
+*.h5
+*.ckpt
+*.safetensors
+*.model
+*.weights
+
+# ====================
+# Datasets
+# ====================
+dataset/**
+datasets/**
+data/**
+!data/.gitkeep
+
+# Pickle files
+*.pkl
+
+# ====================
+# Essays / Papers (PDF)
+# ====================
+*.pdf
+essay/
+essay*/
+**/essay/
+
+# ====================
+# Documents & Archives
+# ====================
+*.docx
+*.zip
+*.rar
+*.7z
+*.tar.gz
+*.pptx
+*.doc
+
+# ====================
+# Images
+# ====================
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.ico
+
+# ====================
+# Training Logs & Results
+# ====================
+*loss*.txt
+*perplexities*.txt
+*log*.txt
+bert-train-log.txt
+evaluations/
+
+# ====================
+# Videos, Audio & Vector DB
+# ====================
+# Video
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.flv
+*.wmv
+
+# Audio
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.aac
+*.wma
+*.m4a
+
+# Vector DB
+videodb/
+videodb*/
+**/videodb/
+videos/
+*.sqlite3
+
+# ====================
+# Frontend (Node.js)
+# ====================
+node_modules/
+.next/
+out/
+.yarn/
+.pnp.*
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# ====================
+# Large Data Files
+# ====================
+*.xlsx
+*.xls
+
+# ====================
+# OS Files
+# ====================
+.DS_Store
+Thumbs.db
+Desktop.ini
